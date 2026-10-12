@@ -1,0 +1,15 @@
+# 统一换行符:所有文本文件在工作区和仓库中一律 LF。
+# 与 .editorconfig 的 end_of_line = lf 保持一致,避免 Windows 上
+# core.autocrlf=true 把工作区改成 CRLF,造成整文件的无意义 diff。
+* text=auto eol=lf
+
+# 二进制资源:禁止任何行尾转换与 diff 尝试。
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.woff  binary
+*.woff2 binary
+*.ttf  binary
+*.eot  binary
