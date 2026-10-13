@@ -17,6 +17,12 @@
                         <el-input-number v-else-if="key == 'opacity'" v-model.number="curComponent.style[key]" :step="0.1" :max="1" :min="0" />
                         <el-input-number v-else-if="key == 'dur'" v-model.number="curComponent.style[key]" :step="1" :min="1" />
                         <el-input v-else-if="key == 'borderTitle'" v-model="curComponent.style[key]" />
+                        <!-- borderRadius 必须用 el-input,不能落到下面兜底的 el-input-number:
+                             input-number 对空值 '' 会自动转成数字 0 并 v-model 写回 store,
+                             于是 getStyle 输出内联 border-radius: 0px,
+                             把组件 CSS 里写的 border-radius: 50% 盖掉 —— 圆形一点就变成方形。
+                             而且它支持 50% / 2em 这类非数值写法,数字输入框做不到。 -->
+                        <el-input v-else-if="key == 'borderRadius'" v-model="curComponent.style[key]" placeholder="如 50% 或 20px" />
                         <el-input-number v-else-if="key == 'left'" v-model.number="curComponent.style[key]" type="number" :min="0" :max="canvasStyleData.width - curComponent.style.width" />
                         <el-input-number v-else-if="key == 'top'" v-model.number="curComponent.style[key]" type="number" :min="0" :max="canvasStyleData.height - curComponent.style.height" />
                         <el-input-number v-else-if="key == 'width'" v-model.number="curComponent.style[key]" type="number" :min="0" :max="canvasStyleData.width - curComponent.style.left" />

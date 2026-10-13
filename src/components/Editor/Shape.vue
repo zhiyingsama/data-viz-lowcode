@@ -27,6 +27,10 @@ import calculateComponentPositonAndSize from '@/utils/calculateComponentPositonA
 import { mod360 } from '@/utils/translate'
 import { isPreventDrop } from '@/utils/utils'
 
+// 直线较细时,上下两个控制点之间需要撑开的最小间距(px)。
+// 控制点直径 8px,小于这个间距会互相重叠、只能点到最上面那个。
+const MIN_LINE_POINT_GAP = 16
+
 export default {
     props: {
         active: {
@@ -52,7 +56,8 @@ export default {
     data() {
         return {
             pointList: ['lt', 't', 'rt', 'r', 'rb', 'b', 'lb', 'l'], // 八个方向
-            pointList2: ['r', 'l'], // 左右两个方向
+            // 直线专用:两端(l/r)只控长短,中间(t/b)只控粗细
+            linePointList: ['l', 't', 'r', 'b'],
             initialAngle: { // 每个点对应的初始角度
                 lt: 0,
                 t: 45,
@@ -96,7 +101,15 @@ export default {
     },
     methods: {
         getPointList() {
-            return this.element.component === 'line-shape' ? this.pointList2 : this.pointList
+            // 组件名是 LineShape。原来这里写的是 'line-shape'(全小写),
+            // 和注册表里的 component 值对不上,这个分支从来没命中过,
+            // 直线一直用的是八点控制框 —— 但直线默认只有 2px 高,
+            // 八个点全挤在这 2px 里,中间四个完全没法操作。
+            if (this.element.component === 'LineShape') {
+                return this.linePointList
+            }
+
+            return this.pointList
         },
 
         isActive() {
@@ -149,6 +162,7 @@ export default {
 
         getPointStyle(point) {
             const { width, height } = this.defaultStyle
+            const isLine = this.element.component === 'LineShape'
             const hasT = /t/.test(point)
             const hasB = /b/.test(point)
             const hasL = /l/.test(point)
@@ -174,6 +188,15 @@ export default {
                 }
             }
 
+            // 直线默认只有 2px 高,上下两个点会完全重叠、只能点到最上面那个。
+            // 高度够时保持贴边(0 和 height);不够时围绕直线中心对称撑开,
+            // 这样两个点离线的距离相同,不会出现某个点孤零零飘到很远的情况。
+            // 必须在拼 style 之前算,否则改了 newTop 也不会反映到 top 上。
+            if (isLine && (hasT || hasB) && height < MIN_LINE_POINT_GAP) {
+                const halfGap = MIN_LINE_POINT_GAP / 2
+                newTop = hasT ? height / 2 - halfGap : height / 2 + halfGap
+            }
+
             const style = {
                 marginLeft: '-4px',
                 marginTop: '-4px',
@@ -186,12 +209,15 @@ export default {
         },
 
         getCursor() {
-            const { angleToCursor, initialAngle, pointList, curComponent } = this
+            const { angleToCursor, initialAngle, curComponent } = this
             const rotate = mod360(curComponent.style.rotate) // 取余 360
             const result = {}
             let lastMatchIndex = -1 // 从上一个命中的角度的索引开始匹配下一个，降低时间复杂度
 
-            pointList.forEach(point => {
+            // 必须遍历当前组件实际用的点列表,不能写死 pointList:
+            // 直线用的是 linePointList,不在 pointList 里,
+            // 那样算出来的 cursor 会是 undefined,鼠标样式会退化成默认箭头
+            this.getPointList().forEach(point => {
                 const angle = mod360(initialAngle[point] + rotate)
                 const len = angleToCursor.length
                 // eslint-disable-next-line no-constant-condition
@@ -284,6 +310,18 @@ export default {
 
             const style = { ...this.defaultStyle }
 
+            // 直线只有两种拖法,语义固定:
+            //   l / r → 只改宽度(长短),高度不动
+            //   t / b → 只改高度(粗细),宽度不动
+            // 传 false 关掉 needLockProportion,避免锁比例时把宽度也一起改掉,
+            // 那就不是"只控长短/只控粗细"了
+            const isLine = this.element.component === 'LineShape'
+            const linePoint = isLine ? point : ''
+
+            // 记录初始宽高,直线拖拽时用来保证另一个维度不变
+            const startWidth = style.width
+            const startHeight = style.height
+
             // 组件宽高比
             const proportion = style.width / style.height
 
@@ -315,7 +353,7 @@ export default {
             let needSave = false
             let isFirst = true
 
-            const needLockProportion = this.isNeedLockProportion()
+            const needLockProportion = linePoint ? false : this.isNeedLockProportion()
             const move = (moveEvent) => {
                 // 第一次点击时也会触发 move，所以会有“刚点击组件但未移动，组件的大小却改变了”的情况发生
                 // 因此第一次点击时不触发 move 事件
@@ -335,6 +373,18 @@ export default {
                     curPoint,
                     symmetricPoint,
                 })
+
+                // 直线拖细时 newHeight 可能算成 0 甚至负数,
+                // 会让整条线消失且无法再拖回来,给个下限兜住
+                if (isLine) {
+                    if (linePoint === 't' || linePoint === 'b') {
+                        style.width = startWidth
+                        style.height = Math.max(Math.round(style.height), 1)
+                    } else {
+                        style.height = startHeight
+                        style.width = Math.max(Math.round(style.width), 1)
+                    }
+                }
 
                 this.$store.commit('setShapeStyle', style)
             }

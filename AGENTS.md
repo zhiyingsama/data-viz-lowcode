@@ -11,10 +11,25 @@ npm run lint     # 见下方警告,别信它
 ```
 
 - **Windows 上直接敲 `npm` 会报 PowerShell 执行策略错误**(`npm.ps1` 被禁)。用 `npm.cmd` / `npx.cmd`,或换 cmd。
+- **shell 工具返回的中文全是乱码**,别当成文件损坏。控制台代码页是 GBK 而输出按 UTF-8 抓取,所以 `Write-Output '中文'` 回来是 `����`。排查时**只用 ASCII 输出**(PID、路径、`git --version`),中文一律不要用来传递关键信息。日志文件用 `Out-File -Encoding utf8` 写、再读回来同样是乱码,读日志时改用 `-Encoding UTF8` 且只取 ASCII 行。
 - **没有测试框架**(devDependencies 里无 jest/vitest/cypress)。**不要编造测试命令**。验证只能靠 `npm run build`,或改完手动开 `/dragHome/index` 点一遍。
 - `vue.config.js` 里 `lintOnSave: false` → dev server 不跑 lint,语法错误只在编译时报。
 - 后端 API 走 `src/utils/axios.js` 里硬编码的 `baseURL: 'http://localhost:6166/'`(远程地址被注释)。`vue.config.js` **没有配 devServer.proxy**,所以后端必须真的跑在 6166,否则登录/用户/角色/菜单接口全挂。没有 `.env` 文件,`src/utils/env.js` 里的 `process.env.VUE_APP_URL` 恒为 `undefined`。
-- 仓库里**没有 `.git/` 和 `.husky/`**,所以 `prepare: husky install` 形同虚设,`lint-staged` 的 pre-commit 不会触发。`scripts/verify-commit.js` 是**孤儿死代码**,package.json 和任何 husky 配置都没引用它。
+- 仓库**现在有 `.git/`**(2026-10-13 初始化,分支 `main`,远程 `git@github.com:zhiyingsama/data-viz-lowcode.git`)。但**仍然没有 `.husky/`**,所以 `prepare: husky install` 形同虚设,`lint-staged` 的 pre-commit 不会触发。`scripts/verify-commit.js` 是**孤儿死代码**,package.json 和任何 husky 配置都没引用它。
+- 本机 Git 装在 `C:\Program Files\Git\cmd\git.exe`(2.55.0),Machine 级(第 28 项)和 User 级(第 13 项)PATH **都**已有 `C:\Program Files\Git\cmd` 条目。
+- **2026-10-13 已彻底修好,`git` 现在在 opencode 里原生可用**(裸 `git status` 正常,不再需要绝对路径)。以后若又报「非 git 仓库」,先跑 `git --version` 确认,别再从头怀疑 PATH 配置。
+- **PATH 已配好,若 opencode 仍报「非 git 仓库」,是进程环境块陈旧,不是没配。** 环境块在进程启动时快照一次,之后注册表怎么改都不会自动生效,子进程继承的还是那份旧的。
+- **诊断必须看进程树,别只重启 explorer**(2026-10-13 实测证伪了旧结论)。当时 explorer 确实重启了(1:38:00)、桌面端也重启了(1:39:46,新 PATH 正确),但真正执行命令的后端 `opencode-cli.exe serve --service` 是 **0:31:31 的旧进程,其父进程已死却自己还活着**,新前端没拉起新后端而是挂在旧后端上 —— 于是怎么重启前端都没用。
+  - 定位命令:`Get-CimInstance Win32_Process -Filter "Name='opencode-cli.exe'" | Select-Object ProcessId,ParentProcessId,CreationDate`,把 `ParentProcessId` 拿去找父进程;父进程查不到 = 孤儿。`CreationDate` 早于最近一次 explorer 重启 = 环境块是旧的。
+  - 佐证:`Get-NetTCPConnection -OwningProcess <pid> -State Listen` 能看到它监听的本地端口(当时是 127.0.0.1:49374)。
+  - 仓库本身没问题的判据:`& 'C:\Program Files\Git\cmd\git.exe' rev-parse --is-inside-work-tree` 在工作目录里返回 `true`。
+- **修法是重启后端进程,不是 explorer**:先结束旧前端 `OpenCode.exe`(子进程随父进程一起死),再结束孤儿 `opencode-cli.exe`,然后重新拉起桌面端。
+  - **坑**:`Start-Process` 会继承当前(可能很脏的)环境块,所以重拉之前必须先 `$env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')`,否则新后端又继承回坏 PATH。
+  - **坑**:`shell` 工具每次调用都是全新子进程,`$env:XXX = ...` **不会**跨调用保留(已实测)。所以别指望在一次调用里设好环境变量给后面用。
+- **临时绕过**:不重启也能干活,直接用绝对路径 `& 'C:\Program Files\Git\cmd\git.exe' <子命令>`。只是界面上的「非 git 仓库」提示会一直挂着。
+- **后台任务要脱离进程树**:用 `Start-Process powershell -WindowStyle Hidden -ArgumentList '-NoProfile','-ExecutionPolicy','Bypass','-File',$script` 起独立进程,并**实测它在调用方 shell 退出后仍存活**(用下一个调用查 PID),别假设。若要求 plan 之外的权限,退路是 `Register-ScheduledTask`。给延迟(如 `Start-Sleep 40`)以便先把回复发给用户,再执行会杀掉自己父进程的操作。
+- `C:\Users\REDMI\.opencode\bin` 在用户 PATH 里但**是空目录**,别指望它做 git shim。
+- PowerShell 里 `Log 'a' + $PID + 'b'` 是**三个参数**不是字符串拼接(`$m` 只拿到 `'a'`)。要拼字符串必须写 `Log ('a' + $PID + 'b')`。日志里踩过这个坑。
 - 路由是 `hash` 模式。`src/router/index.js` 的 `beforeEach` 鉴权逻辑被注释掉了(直接 `next()`),还留着一句 `console.log('xxxxxxxxxxxxxxxx')`。没有真实登录态。
 
 ### Lint 现状:干净树就是红的

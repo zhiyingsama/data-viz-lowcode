@@ -440,6 +440,249 @@ const eCharts = [
         },
     },
     {
+        component: 'EChartsCode',
+        propValue:
+        {
+            // 直接粘贴 ECharts Examples 站复制的 option,避免为每种图表再写一套表单
+            code: JSON.stringify({
+                tooltip: { trigger: 'axis' },
+                legend: { data: ['系列一', '系列二'] },
+                xAxis: { type: 'category', data: ['1月', '2月', '3月', '4月', '5月'] },
+                yAxis: { type: 'value' },
+                series: [
+                    { name: '系列一', type: 'bar', data: [120, 200, 150, 80, 170] },
+                    { name: '系列二', type: 'line', data: [100, 150, 120, 60, 140] },
+                ],
+            }, null, 2),
+        },
+        label: 'ECharts代码',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 700,
+            height: 500,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvDigitalFlop',
+            config: JSON.stringify({
+                number: [1234567],
+                content: '{nt}',
+                toFixed: 0,
+                textAlign: 'center',
+                rowGap: 0,
+                style: { fontSize: 30, fill: '#3de7c9' },
+            }, null, 2),
+        },
+        label: '数字翻牌',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 300,
+            height: 80,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvScrollBoard',
+            config: JSON.stringify({
+                header: ['日期', '销售额', '同比'],
+                data: [
+                    ['2026-01-01', '12800', '+3.2%'],
+                    ['2026-01-02', '15400', '+5.7%'],
+                    ['2026-01-03', '9800', '-1.4%'],
+                    ['2026-01-04', '21600', '+9.1%'],
+                    ['2026-01-05', '17300', '+2.8%'],
+                ],
+                config: {
+                    columnWidth: [110, 110, 110],
+                    align: ['left', 'right', 'right'],
+                    rowHeight: 34,
+                    headerHeight: 40,
+                    headerBGC: '#1f4f8f',
+                    oddRowBGC: '#0b1a3a',
+                    evenRowBGC: '#071331',
+                    carousel: 'vertical',
+                },
+                index: true,
+            }, null, 2),
+        },
+        label: '滚动大屏',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 500,
+            height: 280,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvScrollRankingBoard',
+            config: JSON.stringify({
+                data: [
+                    { name: '华东大区', value: 9860 },
+                    { name: '华北大区', value: 8720 },
+                    { name: '华南大区', value: 7430 },
+                    { name: '西南大区', value: 6110 },
+                    { name: '华中大区', value: 5280 },
+                ],
+                rowNum: 5,
+                waitTime: 2000,
+                carousel: 'single',
+                unit: '台',
+                sort: true,
+            }, null, 2),
+        },
+        label: '滚动排行',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 300,
+            height: 300,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvCapsuleChart',
+            config: JSON.stringify({
+                data: [
+                    { name: '一月', value: 82 },
+                    { name: '二月', value: 68 },
+                    { name: '三月', value: 91 },
+                    { name: '四月', value: 57 },
+                ],
+                unit: '%',
+                showValue: false,
+            }, null, 2),
+        },
+        label: '胶囊图',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 400,
+            height: 300,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvActiveRingChart',
+            config: JSON.stringify({
+                data: [
+                    { name: '销售额', value: 78 },
+                    { name: '新增用户', value: 64 },
+                ],
+                radius: '50%',
+                activeRadius: '55%',
+                lineWidth: 20,
+                activeTimeGap: 3000,
+            }, null, 2),
+        },
+        label: '活动环图',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 300,
+            height: 300,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvConicalColumnChart',
+            config: JSON.stringify({
+                data: [
+                    { name: '一月', value: 42 },
+                    { name: '二月', value: 68 },
+                    { name: '三月', value: 55 },
+                    { name: '四月', value: 91 },
+                ],
+                showValue: true,
+                fontSize: 12,
+                textColor: '#fff',
+            }, null, 2),
+        },
+        label: '锥形柱图',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 400,
+            height: 280,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvPercentPond',
+            config: JSON.stringify({
+                value: 66,
+                colors: ['#3DE7C9', '#00BAFF'],
+                borderWidth: 3,
+                borderGap: 3,
+                lineDash: [5, 1],
+                textColor: '#fff',
+            }, null, 2),
+        },
+        label: '水位计',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 200,
+            height: 200,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvWaterLevelPond',
+            config: JSON.stringify({
+                data: [60, 40, 75],
+                shape: 'roundRect',
+                waveNum: 3,
+                waveHeight: 40,
+                waveOpacity: 0.4,
+                colors: ['#3DE7C9', '#00BAFF'],
+            }, null, 2),
+        },
+        label: '水位池',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 400,
+            height: 200,
+        },
+    },
+    {
+        component: 'DvWidget',
+        propValue:
+        {
+            dvTag: 'DvFlylineChart',
+            config: JSON.stringify({
+                points: [
+                    { name: '北京', value: [116.4, 39.9] },
+                    { name: '上海', value: [121.5, 31.2] },
+                    { name: '广州', value: [113.3, 23.1] },
+                ],
+                k: -0.4,
+                bgImgUrl: '',
+                lines: [
+                    { coords: [[116.4, 39.9], [121.5, 31.2]] },
+                    { coords: [[116.4, 39.9], [113.3, 23.1]] },
+                ],
+            }, null, 2),
+        },
+        label: '飞线图',
+        icon: 'shangwutubiao-',
+        style: {
+            width: 600,
+            height: 400,
+        },
+    },
+    {
         component: 'Globe',
         label: '3D地球',
         icon: 'shangwutubiao-',

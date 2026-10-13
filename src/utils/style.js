@@ -59,6 +59,13 @@ export function getSVGStyle(style, filter = []) {
     return result
 }
 
+// 值里已经带了单位的就不再拼 px。
+// borderRadius 支持 50% / 2em 这类写法,拼成 '25%px' 是非法值会被浏览器整个丢弃,
+// 表现就是"输入框里改了但没反应"。
+function hasUnit(value) {
+    return typeof value === 'string' && /[a-z%]+$/i.test(value.trim())
+}
+
 export function getStyle(style, filter = []) {
     const result = {}
     Object.keys(style).forEach(key => {
@@ -67,7 +74,7 @@ export function getStyle(style, filter = []) {
                 if (style[key] !== '') {
                     result[key] = style[key]
 
-                    if (needUnit.includes(key)) {
+                    if (needUnit.includes(key) && !hasUnit(style[key])) {
                         result[key] += 'px'
                     }
                 }
