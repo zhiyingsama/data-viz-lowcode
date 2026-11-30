@@ -1,471 +1,89 @@
-<div align="center">
+# DATA-VIZ · 低代码大屏编辑器
 
-<img src="public/image/onetwin.png" alt="OneTwin" width="100" />
+Vue 2 拖拽式大屏/看板编辑器：左侧组件库拖到画布、右侧改属性，画布数据存浏览器 localStorage，可导出独立查看器。附带数据存储、AI 数据分析、爬虫库、概览配置等模块。
 
-# 壹孪 OneTwin
-
-### AI 原生数字孪生可视化平台
-
-**AI 智能体驱动 · 场景 API 开放 · 自然语言控制 · 毫秒级实时**
-
-[![官网](https://img.shields.io/badge/官网-onetwin.cn-0A84FF?style=flat-square)](https://onetwin.cn)
-[![文档](https://img.shields.io/badge/文档-onetwin.cn/docs-0A84FF?style=flat-square)](https://onetwin.cn/docs)
-[![Gitee](https://img.shields.io/badge/Gitee-仓库-C71D23?style=flat-square)](https://gitee.com/wei_feng_qin/wantonly-drag-open)
-[![GitHub](https://img.shields.io/badge/GitHub-仓库-181717?style=flat-square)](https://github.com/1035141145/wantonly-drag-open)
-[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)]()
-
-[🚀 在线体验](#-快速体验) · [📖 文档](https://onetwin.cn/docs) · [🎬 演示视频](#-演示视频) · [💬 交流群](#-联系方式)
-
-</div>
-
----
-
-## 🚀 开源说明
-
-本项目开源了**低代码编辑器的核心框架**，非完整版本。包含：
-
-- ✅ 完整的拖拽式画布编辑器
-- ✅ 少量示例拖拽组件
-- ✅ 组件联动 / 事件 / 动画体系
-- ✅ 本地数据持久化
-
-你可以基于此框架自行扩展更多组件，对接后端数据库即可构建完整项目，在Vibe Coding，依托于这个基础框架，您可以轻松拓展自己的数据可视化平台。
-
-> 💡  **完整商业版本** 包含更多组件、三维孪生引擎、**AI 智能体能力、场景 API 开放接口**、权限管理等。
-> 💡 **如果这个项目对你有帮助，请给一个 ⭐ Star，**
----
-
-## AI设计模式
-
-AI智能体辅助设计，通过自然语言描述即可自动生成场景布局、推荐组件搭配，大幅降低设计门槛，提升搭建效率
-
-![预览8](public/image/AI.png)
-![预览9](public/image/AI2.png)
-
-
-Agent模式流程（核心）
-> 📸 展开流程
-
-<details>
-<summary><b>展开流程</b></summary>
-
+仓库分两半：
 
 ```
-handleSubmitAgent(value, agentRefs)               [useAiChat.js L219]
-  │
-  ├─ 初始化: agentLogs=[], agentProgress=null, lastAgentResult=null
-  ├─ 创建 AbortController
-  ├─ 推入agentConversationHistory
-  │
-  ▼
-agentLoop(userMessage, options)                   [agent-loop.js]
-  │
-  ├─ actionLayer = createEditorActionLayer()
-  ├─ snapshotIndexBefore = snapshotStore.snapshotIndex
-  │
-  ▼
-runOrchestrator(userMessage, options)             [orchestrator.js]
-  │
-  ├─ 创建 themeCtx = createThemeContext(canvasW, canvasH)
-  │   初始值: {primaryColor:"#00e9db", secondaryColor:"#00c0e9",
-  │           scene:"default", headerIndex:0, borderIndex:0, ...}
-  │
-  ├─ 继承 prevThemeContext.usedLayouts
-  │
-  ▼
-┌─────────────────────────────────────────────────────────┐
-│              analyzeIntent(userMessage, ...)             │
-│                  [intent-analyzer.js]                    │
-│                                                         │
-│  1. 构建skill列表文本 (registry.list)                    │
-│  2. 构建画布信息 (buildCanvasInfo)                       │
-│  3. 调用 askAi() (最多重试2次)                           │
-│  4. 解析AI返回JSON: extractJson() → JSON.parse()        │
-│  5. 过滤无效skill                                       │
-│  6. 返回 plan: {intent, skills, scene, reason,          │
-│                clarifyOptions}                           │
-└─────────────────────────────────────────────────────────┘
-  │
-  ├─ plan.intent === "clarify"
-  │   → 返回 {text: 澄清选项, clarifyOptions: [...]}
-  │
-  ├─ plan.intent === "question" || skills.length === 0
-  │   → 返回 {text: "无法识别操作意图"}
-  │
-  ├─ 正常流程继续 ↓
-  │
-  ├─ ═══ 自动追加 data-fill ═══
-  │   ├─ 有design但没data-fill → 追加 data-fill
-  │   └─ 有component-swap/add但没data-fill → 追加 data-fill(_pendingTargetIds)
-  │
-  ├─ ═══ 重试数据填充检测 ═══
-  │   userMessage.match(/\[failedIds:([^\]]+)\]/)
-  │   → 提取retryIds → 注入data-fill的params.targetIds
-  │
-  ▼
-┌─────────────────────────────────────────────────────────┐
-│              顺序执行 skill 链                            │
-│                                                         │
-│  for each skillPlan in plan.skills:                     │
-│    │                                                    │
-│    ├─ 获取 skill = registry.get(skillPlan.skill)        │
-│    ├─ 构建 ctx = {themeContext, canvasState,             │
-│    │     actionLayer, userMessage, planParams,           │
-│    │     scene, onLog, imgUrl, signal, skipCurrentRef,   │
-│    │     analyzeCanvas}                                  │
-│    │                                                    │
-│    ├─ _pendingTargetIds处理:                             │
-│    │   从前面skill的result收集swappedIds/addedIds         │
-│    │   → 作为data-fill的targetIds                        │
-│    │   没收集到 → 跳过data-fill                           │
-│    │                                                    │
-│    ├─ 调用 skill.handler(ctx)                            │
-│    │                                                    │
-│    ├─ 收集结果: {skill, success, message,                │
-│    │     themeUpdates, diagnoseData, failedIds}          │
-│    │                                                    │
-│    ├─ success && themeUpdates → 更新themeCtx             │
-│    │                                                    │
-│    └─ success===false && result.abort → 终止后续执行     │
-└─────────────────────────────────────────────────────────┘
-  │
-  ▼
-返回: {success, text, steps, themeContext, intent, scene,
-       diagnoseData, failedFillIds}
-  │
-  ▼
-结果处理 [useAiChat.js L283-341]
-  │
-  ├─ 更新 agentSteps (running → done)
-  ├─ 保存 themeContext → savedThemeContext
-  ├─ 推入 agentConversationHistory
-  │
-  ├─ clarifyOptions处理:
-  │   intent==="clarify" → 显示澄清选项
-  │
-  ├─ diagnoseData处理:
-  │   有actions → 填充diagnoseSuggestions(一键修复面板)
-  │
-  ├─ failedFillIds处理:
-  │   有值 → 设置failedFillIds ref → 显示重试按钮
-  │
-  ├─ 构建displayContent → 更新list最后一个气泡
-  └─ lock = false
+frontend/   Vue 2 前端（vue-cli 5 构建），静态文件，可托管到 GitHub Pages
+backend/    零依赖 Node 后端（node:http，无 npm 依赖），必须单独跑
 ```
 
-</details>
-
-## 🎮 三维孪生引擎
-
-AI 智能体的"身体"——承载所有智能交互的三维场景引擎：
-
-| 能力 | 说明 |
-|:---|:---|
-| 双引擎渲染 | Three.js + Cesium.js，覆盖室内/室外/地球级场景 |
-| 二维组件与场景完美融合 | 任意的二维组件都能轻松融入三维场景中，CSS2D、CSS3D|
-| 单按钮、按钮组交互 | 通过单按钮和按钮组，轻松实现数字孪生复杂的场景交互设计 |
-| 模型编辑器 | 内置轻量级编辑器，导入即编辑 |
-| 工业元宇宙 | 第一/三人称漫游，碰撞检测，多角色，角色靠近触发场景事件，实现工业元宇宙 |
-| 着色器特效 | 集成60+独立场景和模型材质着色器，发光/波纹/火焰/管道流动/城市扫描等等一键应用 |
-| 后处理 | 辉光/亮度/对比度/赛博朋克预设 |
-| 材质替换 | 材质快选快换，支持金属度光泽度、透明度 |
-| 环境预设 | 日出/夜景/工业风一键切换 |
-| 远程遥控 | API 控制相机/模型/动画，手机端操控大屏 |
-| 环境预设 | 日出/夜景/工业风一键切换 |
-| 场景API开放 | 场景功能可以通过API毫秒级调用触发，为对接外部智能体对接提供简单的控制方案 |
----
-
+前端所有接口都打后端，**只部署前端等于功能不可用**（登录、数据集、AI、爬虫全部依赖后端）。
 
 ---
 
-> **AI 不只是辅助工具，它是数字孪生的灵魂。**
->
-> 壹孪让 AI 智能体直接驱动数字孪生场景——说一句话，场景即响应；接一个智能体，场景即联动。
+## 本地运行
 
----
-
-## 🤖 AI 智能体：数字孪生的核心引擎
-
-壹孪的 AI 不是"锦上添花"，而是整个平台的中枢神经。AI 智能体通过标准化接口与数字孪生场景深度耦合，实现从感知、理解到决策、执行的完整闭环。
-
-### Vosk语音引擎+智能体模式
-
-AI 智能体通过自然语言理解用户意图，自动转换为标准化的场景控制指令并执行：
-
-```
-用户说话 → NLP 理解意图 → 识别需求类型 → 生成指令 JSON → 验证指令 → 执行操作
-```
-
-- **自然语言驱动** — 说"巡检 A 栋"，AI 自动定位建筑、规划路径、切换视角
-- **指令自动生成** — AI 将语义转换为标准 JSON 指令，无需手动编码
-- **安全验证机制** — 指令执行前自动校验，异常指令拦截并返回提示
-
-### 场景 API 能力开放 — 对接外部智能体
-
-壹孪将数字孪生场景的完整控制能力通过标准化 API 暴露，**任何外部智能体都可以无缝接入**：
-
-| API 类别 | 能力 |
-|:---|:---|
-| **相机 API** | 视角切换 / 重置 / 自动跟随 / 漫游 |
-| **模型 API** | 显隐 / 高亮 / 移动 / 旋转 / 缩放 |
-| **特效 API** | 光效 / 着色器 / 场景预设 / 雾效 |
-| **动画 API** | 播放 / 停止 / 速度 / 循环 / 权重 |
-| **UI 交互 API** | 标注 / 按钮组 / 面板 / 公告 |
-
-> 💡 **你可以用任何 AI 框架（LangChain / AutoGen / Dify / 自研智能体）对接壹孪场景**，只需通过 WebSocket 发送标准指令即可实现智能体对数字孪生场景的完全控制。
-
-### WebSocket 实时通信协议
-
-基于 WebSocket 的双向实时通信，支持 20+ 种控制指令，毫秒级响应：
-
-```
-AI 调用 → 控制层分发 → 相机/模型/特效/动画/UI → 场景实时更新 → 用户看到变化
-```
-
-### 智能场景联动控制
-
-AI 根据业务规则自动触发多对象联动，实现真正的"智能孪生"：
-
-```
-传感器异常 → AI 评估风险 → 分级响应（紧急/预警/记录）→ 聚焦 + 高亮 + 特效 + 告警 → 场景实时更新
-```
-
-- **设备巡检路径规划** — AI 自动规划最优巡检路线
-- **异常告警可视化** — 风险分级，自动聚焦异常点、高亮显示、弹出告警
-- **动态视角切换** — 根据事件类型自动切换最佳观察视角
-
-### 控制调试界面
-
-具备清晰明朗的API控制调试工具，轻松完成调试
-
-![预览8](public/image/new8.png)
-![预览9](public/image/new9.png)
-
-### AI 能力矩阵
-
-| 能力 | 说明 |
-|:---|:---|
-| 🧠 **AI 智能体模式** | 自然语言 → 指令解析 → 场景控制，全链路自动化 |
-| 🔌 **场景 API 开放** | 标准化接口，支持对接任意外部智能体 |
-| 🎨 **AI 生成 3D 组件** | 大模型驱动，描述即生成 |
-| 🎙️ **语音控制场景** | 语音指令驱动模型显隐、相机视角、动画播放 |
-| 🗺️ **智能巡检路径** | AI 自动规划巡检路线，第一/三人称漫游 |
-| � **场景联动控制** | AI 自动触发多对象联动，异常告警可视化 |
-| 🧑‍💼 **数字人播报** | 文字转语音、多角色切换、远程 API 操控 |
-
----
-
-
-
-## 🖼️ 效果预览
-
-> 📸 以下为真实项目截图，非设计稿
-
-<details>
-<summary><b>📺 点击展开效果预览</b></summary>
-
-![预览1](public/image/new1.png)
-![预览2](public/image/new2.png)
-![预览3](public/image/AI.png)
-![预览3](public/image/AI2.png)
-![预览3](public/image/new3.png)
-![预览4](public/image/new4.png)
-![预览5](public/image/new5.png)
-![预览6](public/image/new6.png)
-![预览7](public/image/new7.png)
-
-
-
-</details>
-
-<details>
-<summary><b>📺 点击展开旧版效果对比</b></summary>
-
-![旧版1](public/image/a.png)
-![旧版2](public/image/b.png)
-![旧版3](public/image/c.png)
-![旧版4](public/image/d.png)
-![旧版5](public/image/e.png)
-![旧版6](public/image/f.png)
-
-</details>
-
----
-
-## 🧩 功能全景
-
-### 组态编辑器
-
-| 功能 | 状态 | 说明 |
-|:---|:---:|:---|
-| 拖拽式画布 | ✅ | 自由拖拽、对齐吸附、网格辅助 |
-| 组件联动 | ✅ | 组件间事件驱动联动 |
-| 快捷键操作 | ✅ | 复制/粘贴/剪切/撤销/重做 |
-| 图层管理 | ✅ | 层级调整、锁定/隐藏 |
-| 组件组合拆分 | ✅ | 多组件组合为 Group |
-| 三维样式转换 | ✅ | 2D 组件一键 3D 化 |
-| 绑定事件/动画 | ✅ | 丰富的交互配置 |
-| 统一接口管理 | ✅ | 全局 API 配置与复用 |
-| 在线编码拓展 | ✅ | 自定义组件开发 |
-| 跨框架上传组件 | ✅ | Vue/React 组件包上传 |
-| 单大屏一键导出 | ✅ | 独立部署无依赖 |
-| 屏幕自适应 | ✅ | 自研算法，一套设计适配所有分辨率 |
-
-### 素材管理
-
-| 功能 | 状态 |
-|:---|:---:|
-| 图片素材 | ✅ |
-| 视频素材 | ✅ |
-| 三维模型 | ✅ |
-| 音频素材 | ✅ |
-| HDR 素材 | ✅ |
-| 收藏夹 | ✅ |
-
-### 三维孪生引擎
-
-| 功能 | 状态 | 说明 |
-|:---|:---:|:---|
-| 模型导入 | ✅ | `.glb` / `.gltf` 等主流格式 |
-| 模型动画 | ✅ | 播放控制、参数配置 |
-| 相机配置 | ✅ | 位置 / 角度 / FOV |
-| 背景配置 | ✅ | 全景图 / HDR 环境映射 |
-| 控制器配置 | ✅ | 缩放阻尼 / 自动旋转 / 俯仰角限制 |
-| 二维孪生交互 | ✅ | 2D 组件嵌入 3D 场景 |
-| 三维孪生交互 | ✅ | 3D 广告牌 / 视频嵌入 |
-| 辅助器 | ✅ | 网格 / 坐标轴 / 帧率 |
-| 单按钮配置 | ✅ | 自动旋转 / 相机切换 / 动画控制 / 材质替换 / 环境效果 |
-| 按钮组配置 | ✅ | 批量场景事件控制 |
-| 模型编辑器 | ✅ | 内置轻量级编辑器 |
-| 模型层级管理 | ✅ | 结构树 / 事件绑定 |
-| 模型点击事件 | ✅ | CSS2D / CSS3D / 动画 / 材质 / 隐藏显示 |
-| 角色靠近事件 | ✅ | 自动讲解 / 区域预警 / 互动触发 |
-| 灯光配置 | ✅ | 环境光 / 点光源 / 平行光 / 聚光灯 |
-| 雾效果 | ✅ | 线性雾 / 指数雾 |
-| 后处理 | ✅ | 辉光 / 亮度 / 对比度 / 赛博朋克预设等 |
-| 环境预设 | ✅ | 日出 / 夜景 / 工业风一键切换 |
-| 机器人巡检 | ✅ | 第一/三人称漫游 / 碰撞检测 / 多角色 |
-| 摄像机轨迹动画 | ✅ | 关键帧编辑 / 开场动画 |
-| 模型动态移动 | ✅ | 路径移动 / API 控制位置 |
-| 流动线条轨迹 | ✅ | 数据流线 / 物流轨迹 |
-| 着色器效果 | ✅ | 自定义 Shader / 发光 / 波纹 / 火焰 / 管道流动 |
-| 材质替换 | ✅ | 颜色 / 透明度 / 金属度 / 游戏级效果 |
-| 远程遥控 | ✅ | API 控制相机 / 模型 / 动画 |
-| API 调试器 | ✅ | 内置调试面板 |
-| 出场动画 | ✅ | 模型 / 相机 / 灯光 |
-
-### 运维管理
-
-| 功能 | 状态 | 说明 |
-|:---|:---:|:---|
-| 看板上下架 | ✅ | 一键上架 / 在线变更 / 安全下架 |
-| 公告推送 | ✅ | 全局广播 / 定向通知 / 紧急告警 |
-| 一键发布 | ✅ | 自动生成访问链接 |
-| 独立项目导出 | ✅ | 私有化部署，数据自主可控 |
-
----
-
-## 🌐 版本对比
-
-| 特性 | 旧版本 | 壹孪新版本 |
-|:---|:---:|:---:|
-| 技术栈 | Vue2 + Webpack | **Vue3 + Vite + Pinia** |
-| AI 智能体 | — | **DeepSeek 大模型 + 场景 API 开放** |
-| 外部智能体对接 | — | **标准化接口，任意框架接入** |
-| 语音控制 | — | **自然语言驱动场景交互** |
-| 数字人播报 | — | **多角色 / API 操控** |
-| 三维孪生场景 | 丰富 | **覆盖绝大部分场景需求** |
-| 模型编辑器 | — | **内置轻量编辑器** |
-| 远程遥控 | — | **API 多端联动** |
-| 编辑器体验 | 基础 | **流畅 · 美观 · 专业** |
-| 数据隔离 | 共享 | **用户独立** |
-| 费用 | 个人免费 | **个人免费** |
-| 私有化部署 | 支持 | **支持** |
-| 独立项目导出 | — | **一键导出独立部署** |
-| 源码购买 | 支持 | **大型企业支持 · 版权买断** |
-
----
-
-## 🚀 快速体验
-
-| 版本 | 地址 | 账号 | 密码 |
-|:---|:---|:---|:---|
-| **新版** | [onetwin.cn](https://onetwin.cn) | `test` | `123456` |
-| 旧版 | [wantonly-drag.com.cn](http://wantonly-drag.com.cn) | `123456@qq.com` | `123456` |
-
----
-
-## 📺 演示视频
-
-🎬 [B 站演示视频 1](https://www.bilibili.com/video/BV1orQJB2Ehz/) · [2](https://www.bilibili.com/video/BV1t4D7BxEL5/) · [3](https://www.bilibili.com/video/BV1aMbTzwEmp/) · [4](https://www.bilibili.com/video/BV1gqmzB7Ej9/) · [5](https://www.bilibili.com/video/BV1t48ue3ErW/) · [6](https://www.bilibili.com/video/BV1p8ktBRE4K/)
-
----
-
-## 🖼️ 版权归属
-
-<img src="public/image/ruanzhu2.png" alt="公众号" width="250" style="margin: 10px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" />
-
-<img src="public/image/banquan.png" alt="公众号" width="250" style="margin: 10px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" />
-
----
-
-## 🛠️ 快速开始
-
-### 环境要求
-
-- Node.js >= 16.x
-- npm >= 8.x
-
-### 安装运行
+需要 Node 18+。
 
 ```bash
-# 安装依赖
+# 1. 起后端（默认 http://localhost:6166）
+cd backend
+node server.js
+
+# 2. 另开一个终端起前端（http://localhost:8080）
+cd frontend
 npm install
-
-# 开发模式
 npm run dev
-
-# 生产打包
-npm run build
 ```
 
----
+测试账号：`admin` / `zhangsan` / `lisi`，密码都是 `123456`。
 
-## 🤝 参与贡献
+前端默认连 `http://localhost:6166/`。要连别的后端地址，在 `frontend/.env.local` 里写：
 
-这是一个**个人独立开发**的项目，目前正在寻找：
+```
+VUE_APP_API_BASE_URL=https://your-backend.example.com/
+```
 
-- 🧑‍💻 **技术合作伙伴** — 一起打磨产品
-- 💰 **投资方** — 加速商业化落地
-- 🏢 **企业客户** — 付费私有化部署 / 源码购买 / 版权买断
-
-如果你看好这个项目，欢迎以任何形式合作。
+`npm run build` 的产物在 `frontend/dist`。
 
 ---
 
-## 🍑 联系方式
+## 部署：前端 GitHub Pages + 后端 Render
 
-<p align="center">
+### 一、后端起在 Render（免费）
 
-**QQ**: 1035141145
+1. 登录 [Render](https://render.com)，`New` → `Blueprint`，选择本仓库。
+2. Render 会读根目录的 `render.yaml`，自动创建 `data-viz-backend` 服务（rootDir=`backend`，启动命令 `npm start`）。
+3. 部署完成后拿到公网地址，形如 `https://data-viz-backend.onrender.com`。
+4. 打开这个地址的 `/health`，返回 200 即成功。
 
-<img src="public/image/qq.png" alt="QQ" width="130" style="margin: 8px 0; border-radius: 6px;" />
+> 免费实例 15 分钟无请求会休眠，首次访问要等 30~60 秒唤醒。
+> 后端数据（爬虫抓取结果、新增的自定义爬虫、AI 服务商配置）写在临时磁盘上，**重新部署会丢失**；仓库里自带的 `backend/data/*.json` 会随部署恢复。
 
-**微信**
+### 二、前端发到 GitHub Pages
 
-<img src="public/image/wechat.png" alt="微信" width="130" style="margin: 8px 0; border-radius: 6px;" />
+1. 仓库 `Settings` → `Pages` → `Build and deployment` → `Source` 选 **GitHub Actions**。
+2. 仓库 `Settings` → `Secrets and variables` → `Actions` → `Variables` → 新建变量：
+   - 名字：`API_BASE_URL`
+   - 值：上一步的 Render 地址，**结尾带斜杠**，例如 `https://data-viz-backend.onrender.com/`
+3. 推送到 `main` 分支，`.github/workflows/deploy-pages.yml` 会自动构建并发布。
+4. 发布完成后地址是 `https://<你的用户名>.github.io/<仓库名>/`。
 
-**🌟 关注公众号，获取更多资讯 🌟**
+`API_BASE_URL` 没配时会回落到 `http://localhost:6166/`，别人打开会接口报错——先配变量再部署。
 
-<img src="public/image/qrcode.jpg" alt="公众号" width="150" style="margin: 10px 0; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" />
+### 三、AI 分析（可选）
 
-</p>
+AI 分析需要一个大模型 API Key，默认走 OpenRouter：
 
+- 在 Render 服务的 `Environment` 里填 `OPENROUTER_API_KEY`；
+- 或部署后进站内「系统 → AI 管理」添加服务商并填 Key（存在后端的临时磁盘上）。
 
+不配也能用平台其他功能，只是 AI 分析会提示未配置。
 
-<div align="center">
+---
 
-**如果这个项目对你有帮助，请给一个 ⭐ Star，这是对独立开发者最大的支持！**
+## 已知限制
 
+- 大屏与 AI 分析记录存在 **浏览器 localStorage**，换浏览器/设备看不到。
+- 后端是内存 + 临时文件，重启后爬虫历史、自定义爬虫、AI 服务商配置会重置。
+- GitHub Pages 是静态托管，无法跑后端；想单仓库全搞定需要把后端搬到支持 Node 的平台（如本项目用的 Render）。
+- 全仓 ESLint/Stylelint 基线本来就有大量告警，`npm run lint` 退出码非 0 属正常。
 
-</div>
+## 目录速查
+
+- `frontend/src/page/` 页面；`frontend/src/custom-component/` 拖拽组件库
+- `frontend/src/utils/dashboardStore.js` 大屏读写；`frontend/src/utils/axios.js` 后端地址
+- `backend/server.js` 路由入口；`backend/lib/` 数据集、AI、爬虫、概览配置
+- `render.yaml` 后端部署描述；`.github/workflows/deploy-pages.yml` 前端发布流水线

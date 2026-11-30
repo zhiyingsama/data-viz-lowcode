@@ -1,0 +1,476 @@
+﻿/**
+ * DATA-VIZ 后台主题（2026-10 视觉重构）
+ *
+ * 配色取自参考稿：深绿侧栏 + 米白内容区 + 金色点缀。
+ * 只定义 token，具体样式在各组件里用 var(--dv-*) 取。
+ * Element UI 的默认色只在 .admin（后台外壳）里覆盖 —— 编辑器是深色的，
+ * 全局改按钮/文字色会把它一起染绿，所以必须限定作用域。
+ */
+
+:root {
+    --dv-ink: #17251f;
+    --dv-ink-2: #3c4a41;
+    --dv-muted: #909d94;
+    --dv-line: #dfe5da;
+    --dv-line-soft: #edf0e9;
+    --dv-bg: #f1f4ef;
+    --dv-card: #fff;
+    --dv-green: #1e6b52;
+    --dv-green-2: #1f8a63;
+    --dv-green-soft: #e8f1ec;
+    --dv-gold: #c9a03d;
+    --dv-gold-soft: #f7efdc;
+    --dv-side: #0b1a13;
+    --dv-side-2: #12281f;
+    --dv-side-text: #8b988f;
+    --dv-danger: #c94f35;
+    --dv-warn: #b8862b;
+    --dv-blue: #4c7fb8;
+    --dv-violet: #8a63b3;
+    --dv-radius: 10px;
+    --dv-radius-lg: 14px;
+    --dv-shadow: 0 1px 2px rgba(23, 37, 31, .05);
+    --dv-shadow-lg: 0 10px 24px rgba(23, 37, 31, .1);
+    --dv-mono: "JetBrains Mono", ui-monospace, sfmono-regular, menlo, consolas, monospace;
+
+    /* 以下四个是「换肤时要一起翻面」的中性色：页面里原本散落的 #fff / #f6f8f4
+       之类都收敛到这里，夜间模式只覆盖 :root 这一份，不用再去改各页面 */
+    --dv-fill: #f6f8f4;
+    --dv-fill-2: #e3e8df;
+    --dv-field: #fff;
+    --dv-hover: #e6ebe2;
+    --dv-danger-soft: #fbece9;
+    --dv-blue-soft: #eaf0f7;
+    --dv-top: rgba(241, 244, 239, .88);
+
+    /* 绿底上的文字色：日间是白字，夜间主色提亮后要换成深色字 */
+    --dv-on-green: #fff;
+}
+
+/**
+ * 夜间模式（2026-11 顶栏太阳/月亮切换）
+ *
+ * 只做一件事：把上面那套 token 换成深绿版。页面和组件全都读 var(--dv-*)，
+ * 所以换肤不需要逐个文件改样式。
+ * 变量挂在 body.is-night 上 —— Element 的弹窗 / 下拉 / 消息框都挂在 body 下，
+ * 选不到 .admin，只有放到 body 才能让它们一起翻面。
+ * .admin.is-night 上再挂一份，纯属保险（外壳自己一定读得到）。
+ */
+@mixin dv-night-tokens {
+    --dv-ink: #e6eee8;
+    --dv-ink-2: #b9c7be;
+    --dv-muted: #7f8f86;
+    --dv-line: #2a3f34;
+    --dv-line-soft: #22362c;
+    --dv-bg: #0c1712;
+    --dv-card: #13221b;
+    --dv-green: #4cbf90;
+    --dv-green-2: #5ccf9f;
+    --dv-green-soft: rgba(76, 191, 144, .14);
+    --dv-gold: #d8b25c;
+    --dv-gold-soft: rgba(216, 178, 92, .14);
+    --dv-side: #08120d;
+    --dv-side-2: #0e2018;
+    --dv-side-text: #7f8f86;
+    --dv-danger: #e0755d;
+    --dv-warn: #d3a352;
+    --dv-blue: #74a6de;
+    --dv-violet: #a985cf;
+    --dv-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+    --dv-shadow-lg: 0 10px 24px rgba(0, 0, 0, .45);
+    --dv-fill: #182a21;
+    --dv-fill-2: #22362c;
+    --dv-field: #0f1e17;
+    --dv-hover: #1d3128;
+    --dv-danger-soft: rgba(224, 117, 93, .16);
+    --dv-blue-soft: rgba(116, 166, 222, .16);
+    --dv-top: rgba(9, 20, 15, .86);
+    --dv-on-green: #08120d;
+}
+
+.admin.is-night {
+    @include dv-night-tokens;
+}
+
+.admin {
+    color: var(--dv-ink);
+
+    /* 上游模板给 #app 设了 text-align: center，后台页面一律拉回左对齐；
+       需要居中的地方各自写 text-align，别依赖继承 */
+    text-align: left;
+
+    .el-button {
+        border-radius: 8px;
+    }
+
+    .el-button--primary {
+        background-color: var(--dv-green);
+        border-color: var(--dv-green);
+
+        &:hover,
+        &:focus {
+            background-color: #22805f;
+            border-color: #22805f;
+        }
+
+        &:active {
+            background-color: #185742;
+            border-color: #185742;
+        }
+
+        &.is-disabled,
+        &.is-disabled:hover {
+            background-color: #a9c2b6;
+            border-color: #a9c2b6;
+        }
+    }
+
+    .el-button--text {
+        color: var(--dv-green);
+
+        &:hover,
+        &:focus {
+            color: var(--dv-green-2);
+        }
+    }
+
+    .el-input__inner,
+    .el-textarea__inner {
+        border-color: var(--dv-line);
+        border-radius: 8px;
+        color: var(--dv-ink);
+    }
+
+    .el-input__inner {
+        background-color: var(--dv-field);
+    }
+
+    /* global.scss 的 .home 块把 textarea 刷成了深灰（编辑器时代留下的），
+       后台页面必须显式写回白底，否则输入框在黑底上看不清 */
+    .el-textarea__inner {
+        background-color: var(--dv-field) !important;
+    }
+
+    .el-input__inner::placeholder,
+    .el-textarea__inner::placeholder {
+        color: var(--dv-muted);
+        opacity: .8;
+    }
+
+    .el-input__inner:focus,
+    .el-textarea__inner:focus {
+        border-color: var(--dv-green-2);
+    }
+
+    .el-select .el-input.is-focus .el-input__inner {
+        border-color: var(--dv-green-2);
+    }
+
+    .el-dialog,
+    .el-message-box {
+        border-radius: var(--dv-radius-lg);
+    }
+
+    .el-table {
+        color: var(--dv-ink);
+
+        th {
+            /* element-ui.scss 里有一条全局 .el-table th{background:#EEF2FE!important}，
+               那是模板时代的淡紫表头，和现在的米白/深绿不搭，这里压掉 */
+            background: var(--dv-fill) !important;
+            color: var(--dv-muted);
+            font-weight: 500;
+        }
+
+        td,
+        th.is-leaf {
+            border-bottom-color: var(--dv-line-soft);
+        }
+
+        &::before {
+            background-color: var(--dv-line-soft);
+        }
+    }
+
+    .el-pagination.is-background .el-pager li:not(.disabled).active {
+        background-color: var(--dv-green);
+    }
+
+    .el-tag {
+        border-radius: 6px;
+    }
+
+    .el-loading-spinner .path {
+        stroke: var(--dv-green);
+    }
+}
+
+/* ---------------- 夜间模式：Element 细节 ---------------- */
+
+.admin.is-night {
+    /* global.scss 的 .home 给外壳写了 color: #000 */
+    color: var(--dv-ink);
+
+    .el-button--default {
+        background-color: var(--dv-fill);
+        border-color: var(--dv-line);
+        color: var(--dv-ink-2);
+
+        &:hover,
+        &:focus {
+            background-color: var(--dv-hover);
+            border-color: var(--dv-green-2);
+            color: var(--dv-green-2);
+        }
+
+        &.is-disabled,
+        &.is-disabled:hover {
+            background-color: var(--dv-card);
+            border-color: var(--dv-line-soft);
+            color: var(--dv-muted);
+        }
+    }
+
+    /* 夜间主色提亮后白字对比不够，改用深色字 */
+    .el-button--primary {
+        color: var(--dv-on-green);
+
+        &:hover,
+        &:focus {
+            background-color: var(--dv-green-2);
+            border-color: var(--dv-green-2);
+            color: var(--dv-on-green);
+        }
+
+        &:active {
+            background-color: #3fa87c;
+            border-color: #3fa87c;
+        }
+
+        &.is-disabled,
+        &.is-disabled:hover {
+            background-color: #2b5545;
+            border-color: #2b5545;
+            color: rgba(230, 238, 232, .45);
+        }
+    }
+
+    .el-button--danger {
+        &.is-plain {
+            background: transparent;
+            border-color: rgba(224, 117, 93, .5);
+            color: var(--dv-danger);
+
+            &:hover,
+            &:focus {
+                background: var(--dv-danger-soft);
+                border-color: var(--dv-danger);
+                color: var(--dv-danger);
+            }
+        }
+    }
+
+    .el-button--text {
+        color: var(--dv-green-2);
+    }
+
+    .el-table,
+    .el-table tr,
+    .el-table td {
+        background-color: transparent;
+    }
+
+    .el-table--border,
+    .el-table--group {
+        border-color: var(--dv-line);
+    }
+
+    .el-table--border td,
+    .el-table--border th {
+        border-right-color: var(--dv-line-soft);
+    }
+
+    .el-table--striped .el-table__body tr.el-table__row--striped td {
+        background: var(--dv-fill);
+    }
+
+    .el-table__body tr:hover > td,
+    .el-table__body tr.current-row > td {
+        background-color: var(--dv-hover) !important;
+    }
+
+    .el-table__empty-text {
+        color: var(--dv-muted);
+    }
+
+    .el-pagination {
+        color: var(--dv-ink-2);
+
+        button,
+        .el-pager li {
+            background: transparent;
+            color: var(--dv-ink-2);
+        }
+
+        .el-pager li.active {
+            color: var(--dv-on-green);
+        }
+    }
+
+    /* 日期范围选择器的内部输入框自己写了白底（.el-date-editor .el-range-input），
+       外层 .el-input__inner 变了它不会跟着变 */
+    .el-date-editor .el-range-input {
+        background-color: transparent;
+        color: var(--dv-ink);
+    }
+
+    .el-date-editor .el-range-separator {
+        color: var(--dv-muted);
+    }
+
+    .el-loading-mask {
+        background-color: rgba(12, 23, 18, .72);
+    }
+}
+
+/* 弹层都挂在 body 下，只能从这里刷；同时把夜间 token 挂到 body 让它们读得到 */
+body.is-night {
+    @include dv-night-tokens;
+
+    background: var(--dv-bg);
+
+    .el-dropdown-menu,
+    .el-select-dropdown,
+    .el-picker-panel,
+    .el-popper {
+        border-color: var(--dv-line);
+        background: var(--dv-card);
+        color: var(--dv-ink);
+    }
+
+    .el-dropdown-menu__item {
+        color: var(--dv-ink-2);
+
+        &:not(.is-disabled):hover,
+        &:focus {
+            background: var(--dv-fill);
+            color: var(--dv-green-2);
+        }
+    }
+
+    .el-dropdown-menu__item--divided {
+        border-top-color: var(--dv-line-soft);
+
+        &::before {
+            background-color: var(--dv-line-soft);
+        }
+    }
+
+    .el-select-dropdown__item {
+        color: var(--dv-ink-2);
+
+        &.hover,
+        &:hover {
+            background: var(--dv-fill);
+        }
+
+        &.selected {
+            color: var(--dv-green-2);
+        }
+    }
+
+    .el-message-box {
+        border-color: var(--dv-line);
+        background: var(--dv-card);
+    }
+
+    .el-message-box__title {
+        color: var(--dv-ink);
+    }
+
+    .el-message-box__content,
+    .el-message-box__message p {
+        color: var(--dv-ink-2);
+    }
+
+    .el-message-box__input .el-input__inner {
+        border-color: var(--dv-line);
+        background: var(--dv-field);
+        color: var(--dv-ink);
+    }
+
+    .el-dialog {
+        background: var(--dv-card);
+    }
+
+    .el-dialog__title {
+        color: var(--dv-ink);
+    }
+
+    .el-dialog__body {
+        color: var(--dv-ink-2);
+    }
+
+    .el-message {
+        border-color: var(--dv-line);
+        background: var(--dv-card);
+    }
+
+    .el-message__content {
+        color: var(--dv-ink);
+    }
+
+    .el-input__inner {
+        border-color: var(--dv-line);
+        background: var(--dv-field);
+        color: var(--dv-ink);
+    }
+
+    .el-date-table th {
+        border-bottom-color: var(--dv-line-soft);
+        color: var(--dv-muted);
+    }
+
+    .el-date-table td.available:hover,
+    .el-date-table td.today span {
+        color: var(--dv-green-2);
+    }
+
+    .el-date-table td.current:not(.disabled) span {
+        background: var(--dv-green);
+        color: #08120d;
+    }
+
+    /* 四个方向的箭头要跟着弹层底色走，否则白尖角很扎眼 */
+    .el-popper[x-placement^="bottom"] .popper__arrow {
+        border-bottom-color: var(--dv-line);
+
+        &::after {
+            border-bottom-color: var(--dv-card);
+        }
+    }
+
+    .el-popper[x-placement^="top"] .popper__arrow {
+        border-top-color: var(--dv-line);
+
+        &::after {
+            border-top-color: var(--dv-card);
+        }
+    }
+
+    .el-popper[x-placement^="left"] .popper__arrow {
+        border-left-color: var(--dv-line);
+
+        &::after {
+            border-left-color: var(--dv-card);
+        }
+    }
+
+    .el-popper[x-placement^="right"] .popper__arrow {
+        border-right-color: var(--dv-line);
+
+        &::after {
+            border-right-color: var(--dv-card);
+        }
+    }
+}

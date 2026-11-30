@@ -13,3 +13,7 @@
 *.woff2 binary
 *.ttf  binary
 *.eot  binary
+
+# Batch files must stay CRLF: cmd.exe seeks by byte offset for goto/call labels.
+# Last rule wins, so this overrides eol=lf above.
+*.bat  text  eol=crlf

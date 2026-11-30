@@ -1,0 +1,954 @@
+[
+  {
+    "rank": 1,
+    "manufacturer": "比亚迪",
+    "sales": 3105498,
+    "share": "12.99%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57328.gif"
+  },
+  {
+    "rank": 2,
+    "manufacturer": "大众",
+    "sales": 1888493,
+    "share": "7.9%",
+    "country": "德国",
+    "logo": "https://i.img16888.com/carlogo75/57411.gif"
+  },
+  {
+    "rank": 3,
+    "manufacturer": "丰田",
+    "sales": 1577247,
+    "share": "6.6%",
+    "country": "日本",
+    "logo": "https://i.img16888.com/carlogo75/57500.gif"
+  },
+  {
+    "rank": 4,
+    "manufacturer": "吉利汽车",
+    "sales": 1075048,
+    "share": "4.5%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57604.gif"
+  },
+  {
+    "rank": 5,
+    "manufacturer": "吉利银河",
+    "sales": 1006670,
+    "share": "4.21%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129817.gif"
+  },
+  {
+    "rank": 6,
+    "manufacturer": "五菱汽车",
+    "sales": 1003244,
+    "share": "4.2%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/125976.gif"
+  },
+  {
+    "rank": 7,
+    "manufacturer": "长安",
+    "sales": 719257,
+    "share": "3.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57378.gif"
+  },
+  {
+    "rank": 8,
+    "manufacturer": "本田",
+    "sales": 641247,
+    "share": "2.68%",
+    "country": "日本",
+    "logo": "https://i.img16888.com/carlogo75/57305.gif"
+  },
+  {
+    "rank": 9,
+    "manufacturer": "特斯拉",
+    "sales": 625698,
+    "share": "2.62%",
+    "country": "美国",
+    "logo": "https://i.img16888.com/carlogo75/126359.gif"
+  },
+  {
+    "rank": 10,
+    "manufacturer": "奇瑞",
+    "sales": 597178,
+    "share": "2.5%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57823.gif"
+  },
+  {
+    "rank": 11,
+    "manufacturer": "鸿蒙智行",
+    "sales": 583986,
+    "share": "2.44%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129405.gif"
+  },
+  {
+    "rank": 12,
+    "manufacturer": "日产",
+    "sales": 575831,
+    "share": "2.41%",
+    "country": "日本",
+    "logo": "https://i.img16888.com/carlogo75/57864.gif"
+  },
+  {
+    "rank": 13,
+    "manufacturer": "奥迪",
+    "sales": 575012,
+    "share": "2.41%",
+    "country": "德国",
+    "logo": "https://i.img16888.com/carlogo75/57229.gif"
+  },
+  {
+    "rank": 14,
+    "manufacturer": "宝马",
+    "sales": 525702,
+    "share": "2.2%",
+    "country": "德国",
+    "logo": "https://i.img16888.com/carlogo75/57248.gif"
+  },
+  {
+    "rank": 15,
+    "manufacturer": "零跑汽车",
+    "sales": 521260,
+    "share": "2.18%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128161.gif"
+  },
+  {
+    "rank": 16,
+    "manufacturer": "奔驰",
+    "sales": 471344,
+    "share": "1.97%",
+    "country": "德国",
+    "logo": "https://i.img16888.com/carlogo75/57279.gif"
+  },
+  {
+    "rank": 17,
+    "manufacturer": "红旗",
+    "sales": 446537,
+    "share": "1.87%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57584.gif"
+  },
+  {
+    "rank": 18,
+    "manufacturer": "小米汽车",
+    "sales": 411837,
+    "share": "1.72%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129795.gif"
+  },
+  {
+    "rank": 19,
+    "manufacturer": "理想",
+    "sales": 406344,
+    "share": "1.7%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128434.gif"
+  },
+  {
+    "rank": 20,
+    "manufacturer": "别克",
+    "sales": 399165,
+    "share": "1.67%",
+    "country": "美国",
+    "logo": "https://i.img16888.com/carlogo75/57354.gif"
+  },
+  {
+    "rank": 21,
+    "manufacturer": "哈弗",
+    "sales": 391138,
+    "share": "1.64%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126026.gif"
+  },
+  {
+    "rank": 22,
+    "manufacturer": "小鹏汽车",
+    "sales": 383873,
+    "share": "1.61%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/127959.gif"
+  },
+  {
+    "rank": 23,
+    "manufacturer": "捷途",
+    "sales": 347783,
+    "share": "1.45%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/127954.gif"
+  },
+  {
+    "rank": 24,
+    "manufacturer": "领克",
+    "sales": 318796,
+    "share": "1.33%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/127597.gif"
+  },
+  {
+    "rank": 25,
+    "manufacturer": "广汽埃安",
+    "sales": 286107,
+    "share": "1.2%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128138.gif"
+  },
+  {
+    "rank": 26,
+    "manufacturer": "长安启源",
+    "sales": 279766,
+    "share": "1.17%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129928.gif"
+  },
+  {
+    "rank": 27,
+    "manufacturer": "广汽传祺",
+    "sales": 246579,
+    "share": "1.03%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57563.gif"
+  },
+  {
+    "rank": 28,
+    "manufacturer": "深蓝汽车",
+    "sales": 242427,
+    "share": "1.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129599.gif"
+  },
+  {
+    "rank": 29,
+    "manufacturer": "方程豹",
+    "sales": 227220,
+    "share": "0.95%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129959.gif"
+  },
+  {
+    "rank": 30,
+    "manufacturer": "极氪",
+    "sales": 201974,
+    "share": "0.84%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129128.gif"
+  },
+  {
+    "rank": 31,
+    "manufacturer": "蔚来",
+    "sales": 178032,
+    "share": "0.74%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126372.gif"
+  },
+  {
+    "rank": 32,
+    "manufacturer": "坦克",
+    "sales": 176001,
+    "share": "0.74%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129278.gif"
+  },
+  {
+    "rank": 33,
+    "manufacturer": "荣威",
+    "sales": 173664,
+    "share": "0.73%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57891.gif"
+  },
+  {
+    "rank": 34,
+    "manufacturer": "奔腾",
+    "sales": 169401,
+    "share": "0.71%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57301.gif"
+  },
+  {
+    "rank": 35,
+    "manufacturer": "ARCFOX极狐",
+    "sales": 161435,
+    "share": "0.68%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128128.gif"
+  },
+  {
+    "rank": 36,
+    "manufacturer": "岚图汽车",
+    "sales": 150306,
+    "share": "0.63%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129115.gif"
+  },
+  {
+    "rank": 37,
+    "manufacturer": "腾势",
+    "sales": 146662,
+    "share": "0.61%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126360.gif"
+  },
+  {
+    "rank": 38,
+    "manufacturer": "奇瑞风云",
+    "sales": 144436,
+    "share": "0.6%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130858.gif"
+  },
+  {
+    "rank": 39,
+    "manufacturer": "名爵",
+    "sales": 137305,
+    "share": "0.57%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57765.gif"
+  },
+  {
+    "rank": 40,
+    "manufacturer": "沃尔沃",
+    "sales": 134614,
+    "share": "0.56%",
+    "country": "瑞典",
+    "logo": "https://i.img16888.com/carlogo75/57979.gif"
+  },
+  {
+    "rank": 41,
+    "manufacturer": "现代",
+    "sales": 125739,
+    "share": "0.53%",
+    "country": "韩国",
+    "logo": "https://i.img16888.com/carlogo75/58001.gif"
+  },
+  {
+    "rank": 42,
+    "manufacturer": "北京",
+    "sales": 124630,
+    "share": "0.52%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57272.gif"
+  },
+  {
+    "rank": 43,
+    "manufacturer": "福特",
+    "sales": 122777,
+    "share": "0.51%",
+    "country": "美国",
+    "logo": "https://i.img16888.com/carlogo75/57534.gif"
+  },
+  {
+    "rank": 44,
+    "manufacturer": "捷达",
+    "sales": 114266,
+    "share": "0.48%",
+    "country": "德国",
+    "logo": "https://i.img16888.com/carlogo75/128465.gif"
+  },
+  {
+    "rank": 45,
+    "manufacturer": "阿维塔",
+    "sales": 113621,
+    "share": "0.48%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129624.gif"
+  },
+  {
+    "rank": 46,
+    "manufacturer": "乐道",
+    "sales": 107599,
+    "share": "0.45%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130237.gif"
+  },
+  {
+    "rank": 47,
+    "manufacturer": "凯迪拉克",
+    "sales": 100814,
+    "share": "0.42%",
+    "country": "美国",
+    "logo": "https://i.img16888.com/carlogo75/57651.gif"
+  },
+  {
+    "rank": 48,
+    "manufacturer": "魏牌",
+    "sales": 98158,
+    "share": "0.41%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/127628.gif"
+  },
+  {
+    "rank": 49,
+    "manufacturer": "东风风神",
+    "sales": 87962,
+    "share": "0.37%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57474.gif"
+  },
+  {
+    "rank": 50,
+    "manufacturer": "马自达",
+    "sales": 87006,
+    "share": "0.36%",
+    "country": "日本",
+    "logo": "https://i.img16888.com/carlogo75/57772.gif"
+  },
+  {
+    "rank": 51,
+    "manufacturer": "智己汽车",
+    "sales": 80253,
+    "share": "0.34%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129158.gif"
+  },
+  {
+    "rank": 52,
+    "manufacturer": "iCar",
+    "sales": 79172,
+    "share": "0.33%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129897.gif"
+  },
+  {
+    "rank": 53,
+    "manufacturer": "起亚",
+    "sales": 71773,
+    "share": "0.3%",
+    "country": "韩国",
+    "logo": "https://i.img16888.com/carlogo75/57838.gif"
+  },
+  {
+    "rank": 54,
+    "manufacturer": "星途",
+    "sales": 53056,
+    "share": "0.22%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128414.gif"
+  },
+  {
+    "rank": 55,
+    "manufacturer": "东风奕派",
+    "sales": 52472,
+    "share": "0.22%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130093.gif"
+  },
+  {
+    "rank": 56,
+    "manufacturer": "东风纳米",
+    "sales": 49563,
+    "share": "0.21%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129431.gif"
+  },
+  {
+    "rank": 57,
+    "manufacturer": "宝骏",
+    "sales": 49262,
+    "share": "0.21%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/125808.gif"
+  },
+  {
+    "rank": 58,
+    "manufacturer": "东风风行",
+    "sales": 43684,
+    "share": "0.18%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126388.gif"
+  },
+  {
+    "rank": 59,
+    "manufacturer": "睿蓝汽车",
+    "sales": 42281,
+    "share": "0.18%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128931.gif"
+  },
+  {
+    "rank": 60,
+    "manufacturer": "萤火虫",
+    "sales": 38653,
+    "share": "0.16%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130819.gif"
+  },
+  {
+    "rank": 61,
+    "manufacturer": "林肯",
+    "sales": 36251,
+    "share": "0.15%",
+    "country": "美国",
+    "logo": "https://i.img16888.com/carlogo75/57725.gif"
+  },
+  {
+    "rank": 62,
+    "manufacturer": "欧拉",
+    "sales": 33931,
+    "share": "0.14%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128306.gif"
+  },
+  {
+    "rank": 63,
+    "manufacturer": "smart",
+    "sales": 30799,
+    "share": "0.13%",
+    "country": "德国",
+    "logo": "https://i.img16888.com/carlogo75/57639.gif"
+  },
+  {
+    "rank": 64,
+    "manufacturer": "长安欧尚",
+    "sales": 29122,
+    "share": "0.12%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126292.gif"
+  },
+  {
+    "rank": 65,
+    "manufacturer": "江铃集团新能源",
+    "sales": 24986,
+    "share": "0.1%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128342.gif"
+  },
+  {
+    "rank": 66,
+    "manufacturer": "凯翼",
+    "sales": 24155,
+    "share": "0.1%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126778.gif"
+  },
+  {
+    "rank": 67,
+    "manufacturer": "启辰",
+    "sales": 23582,
+    "share": "0.1%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126073.gif"
+  },
+  {
+    "rank": 68,
+    "manufacturer": "开瑞",
+    "sales": 21777,
+    "share": "0.09%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57645.gif"
+  },
+  {
+    "rank": 69,
+    "manufacturer": "北京汽车",
+    "sales": 21612,
+    "share": "0.09%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126169.gif"
+  },
+  {
+    "rank": 70,
+    "manufacturer": "蓝电",
+    "sales": 19962,
+    "share": "0.08%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129848.gif"
+  },
+  {
+    "rank": 71,
+    "manufacturer": "北汽制造",
+    "sales": 19718,
+    "share": "0.08%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126283.gif"
+  },
+  {
+    "rank": 72,
+    "manufacturer": "雪铁龙",
+    "sales": 18183,
+    "share": "0.08%",
+    "country": "法国",
+    "logo": "https://i.img16888.com/carlogo75/58044.gif"
+  },
+  {
+    "rank": 73,
+    "manufacturer": "瑞驰新能源",
+    "sales": 17801,
+    "share": "0.07%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128098.gif"
+  },
+  {
+    "rank": 74,
+    "manufacturer": "标致",
+    "sales": 17761,
+    "share": "0.07%",
+    "country": "法国",
+    "logo": "https://i.img16888.com/carlogo75/57338.gif"
+  },
+  {
+    "rank": 75,
+    "manufacturer": "上汽大通MAXUS",
+    "sales": 17436,
+    "share": "0.07%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126162.gif"
+  },
+  {
+    "rank": 76,
+    "manufacturer": "曹操汽车",
+    "sales": 17139,
+    "share": "0.07%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129864.gif"
+  },
+  {
+    "rank": 77,
+    "manufacturer": "212",
+    "sales": 17006,
+    "share": "0.07%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130668.gif"
+  },
+  {
+    "rank": 78,
+    "manufacturer": "斯柯达",
+    "sales": 15000,
+    "share": "0.06%",
+    "country": "捷克",
+    "logo": "https://i.img16888.com/carlogo75/57954.gif"
+  },
+  {
+    "rank": 79,
+    "manufacturer": "极石",
+    "sales": 14749,
+    "share": "0.06%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129997.gif"
+  },
+  {
+    "rank": 80,
+    "manufacturer": "昊铂",
+    "sales": 14406,
+    "share": "0.06%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130023.gif"
+  },
+  {
+    "rank": 81,
+    "manufacturer": "捷豹",
+    "sales": 14193,
+    "share": "0.06%",
+    "country": "英国",
+    "logo": "https://i.img16888.com/carlogo75/57631.gif"
+  },
+  {
+    "rank": 82,
+    "manufacturer": "SRM鑫源",
+    "sales": 14030,
+    "share": "0.06%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128772.gif"
+  },
+  {
+    "rank": 83,
+    "manufacturer": "路虎",
+    "sales": 12268,
+    "share": "0.05%",
+    "country": "英国",
+    "logo": "https://i.img16888.com/carlogo75/57756.gif"
+  },
+  {
+    "rank": 84,
+    "manufacturer": "长安凯程",
+    "sales": 11681,
+    "share": "0.05%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128310.gif"
+  },
+  {
+    "rank": 85,
+    "manufacturer": "瑞风汽车",
+    "sales": 11436,
+    "share": "0.05%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129579.gif"
+  },
+  {
+    "rank": 86,
+    "manufacturer": "MINI",
+    "sales": 10164,
+    "share": "0.04%",
+    "country": "英国",
+    "logo": "https://i.img16888.com/carlogo75/57795.gif"
+  },
+  {
+    "rank": 87,
+    "manufacturer": "知豆",
+    "sales": 9677,
+    "share": "0.04%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/127041.gif"
+  },
+  {
+    "rank": 88,
+    "manufacturer": "吉利几何",
+    "sales": 9538,
+    "share": "0.04%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128463.gif"
+  },
+  {
+    "rank": 89,
+    "manufacturer": "雪佛兰",
+    "sales": 8746,
+    "share": "0.04%",
+    "country": "美国",
+    "logo": "https://i.img16888.com/carlogo75/58024.gif"
+  },
+  {
+    "rank": 90,
+    "manufacturer": "凌宝汽车",
+    "sales": 7468,
+    "share": "0.03%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128893.gif"
+  },
+  {
+    "rank": 91,
+    "manufacturer": "奥迪AUDI",
+    "sales": 6650,
+    "share": "0.03%",
+    "country": "德国",
+    "logo": "https://i.img16888.com/carlogo75/130912.gif"
+  },
+  {
+    "rank": 92,
+    "manufacturer": "猛士",
+    "sales": 6460,
+    "share": "0.03%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129763.gif"
+  },
+  {
+    "rank": 93,
+    "manufacturer": "江淮钇为",
+    "sales": 5090,
+    "share": "0.02%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129884.gif"
+  },
+  {
+    "rank": 94,
+    "manufacturer": "东风富康",
+    "sales": 4831,
+    "share": "0.02%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128260.gif"
+  },
+  {
+    "rank": 95,
+    "manufacturer": "SWM斯威汽车",
+    "sales": 4651,
+    "share": "0.02%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/127717.gif"
+  },
+  {
+    "rank": 96,
+    "manufacturer": "捷途纵横",
+    "sales": 4625,
+    "share": "0.02%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130952.gif"
+  },
+  {
+    "rank": 97,
+    "manufacturer": "仰望",
+    "sales": 4589,
+    "share": "0.02%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129775.gif"
+  },
+  {
+    "rank": 98,
+    "manufacturer": "创维汽车",
+    "sales": 3763,
+    "share": "0.02%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128947.gif"
+  },
+  {
+    "rank": 99,
+    "manufacturer": "东风风光",
+    "sales": 3729,
+    "share": "0.02%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/127364.gif"
+  },
+  {
+    "rank": 100,
+    "manufacturer": "灵悉",
+    "sales": 3412,
+    "share": "0.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130180.gif"
+  },
+  {
+    "rank": 101,
+    "manufacturer": "海马",
+    "sales": 3281,
+    "share": "0.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/57571.gif"
+  },
+  {
+    "rank": 102,
+    "manufacturer": "飞凡汽车",
+    "sales": 3083,
+    "share": "0.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129035.gif"
+  },
+  {
+    "rank": 103,
+    "manufacturer": "领途汽车",
+    "sales": 1821,
+    "share": "0.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128287.gif"
+  },
+  {
+    "rank": 104,
+    "manufacturer": "示界",
+    "sales": 1769,
+    "share": "0.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130849.gif"
+  },
+  {
+    "rank": 105,
+    "manufacturer": "英菲尼迪",
+    "sales": 1550,
+    "share": "0.01%",
+    "country": "日本",
+    "logo": "https://i.img16888.com/carlogo75/58067.gif"
+  },
+  {
+    "rank": 106,
+    "manufacturer": "江淮汽车",
+    "sales": 1344,
+    "share": "0.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130028.gif"
+  },
+  {
+    "rank": 107,
+    "manufacturer": "东风风度",
+    "sales": 1326,
+    "share": "0.01%",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126500.gif"
+  },
+  {
+    "rank": 108,
+    "manufacturer": "哪吒汽车",
+    "sales": 1023,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128139.gif"
+  },
+  {
+    "rank": 109,
+    "manufacturer": "烨",
+    "sales": 893,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130772.gif"
+  },
+  {
+    "rank": 110,
+    "manufacturer": "思皓",
+    "sales": 760,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128651.gif"
+  },
+  {
+    "rank": 111,
+    "manufacturer": "福汽启腾",
+    "sales": 356,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126528.gif"
+  },
+  {
+    "rank": 112,
+    "manufacturer": "合创汽车",
+    "sales": 345,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128793.gif"
+  },
+  {
+    "rank": 113,
+    "manufacturer": "Polestar极星",
+    "sales": 287,
+    "share": "-",
+    "country": "瑞典",
+    "logo": "https://i.img16888.com/carlogo75/127980.gif"
+  },
+  {
+    "rank": 114,
+    "manufacturer": "极越",
+    "sales": 280,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/130048.gif"
+  },
+  {
+    "rank": 115,
+    "manufacturer": "中国重汽VGV",
+    "sales": 166,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/126518.gif"
+  },
+  {
+    "rank": 116,
+    "manufacturer": "一汽",
+    "sales": 114,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/58064.gif"
+  },
+  {
+    "rank": 117,
+    "manufacturer": "LEVC",
+    "sales": 112,
+    "share": "-",
+    "country": "英国",
+    "logo": "https://i.img16888.com/carlogo75/129501.gif"
+  },
+  {
+    "rank": 118,
+    "manufacturer": "小虎",
+    "sales": 20,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/129366.gif"
+  },
+  {
+    "rank": 119,
+    "manufacturer": "广汽集团",
+    "sales": 1,
+    "share": "-",
+    "country": "中国",
+    "logo": "https://i.img16888.com/carlogo75/128694.gif"
+  }
+]

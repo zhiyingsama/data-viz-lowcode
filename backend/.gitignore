@@ -1,0 +1,15 @@
+# 本地私密配置：AI 的 API key 写在这里，绝对不能提交
+.env.local
+.env
+*.local
+# AI 服务商的 key（「系统 → AI 管理」页保存的），同样绝不提交
+.ai-providers.json
+# 用户自己写的爬虫（「资源 → 爬虫库 → 新建爬虫」），一爬虫一个 .js 文件，本机资产
+spiders/
+# 概览页配置（「系统 → 概览配置」页保存的代码），同样是本机资产
+overview.config.js
+
+# 运行时产物
+uploads/*
+!uploads/.gitkeep
+server.out.log

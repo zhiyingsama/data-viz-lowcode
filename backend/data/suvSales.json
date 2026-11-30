@@ -1,0 +1,2753 @@
+[
+  {
+    "rank": 1,
+    "model": "Model Y",
+    "sales": 425337,
+    "manufacturer": "特斯拉中国",
+    "price": "26.35 - 31.35"
+  },
+  {
+    "rank": 2,
+    "model": "星越L",
+    "sales": 244068,
+    "manufacturer": "吉利汽车",
+    "price": "13.97 - 17.97"
+  },
+  {
+    "rank": 3,
+    "model": "博越L",
+    "sales": 232926,
+    "manufacturer": "吉利汽车",
+    "price": "9.99 - 14.97"
+  },
+  {
+    "rank": 4,
+    "model": "RAV4荣放",
+    "sales": 204184,
+    "manufacturer": "一汽丰田",
+    "price": "16.98 - 23.88"
+  },
+  {
+    "rank": 5,
+    "model": "途观L",
+    "sales": 202904,
+    "manufacturer": "上汽大众",
+    "price": "18.68 - 26.68"
+  },
+  {
+    "rank": 6,
+    "model": "宋PLUS新能源",
+    "sales": 200276,
+    "manufacturer": "比亚迪",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 7,
+    "model": "元UP",
+    "sales": 189277,
+    "manufacturer": "比亚迪",
+    "price": "7.48 - 11.98"
+  },
+  {
+    "rank": 8,
+    "model": "卡罗拉锐放",
+    "sales": 186575,
+    "manufacturer": "一汽丰田",
+    "price": "12.68 - 18.48"
+  },
+  {
+    "rank": 9,
+    "model": "宋Pro新能源",
+    "sales": 180661,
+    "manufacturer": "比亚迪",
+    "price": "10.28 - 13.38"
+  },
+  {
+    "rank": 10,
+    "model": "瑞虎8",
+    "sales": 179465,
+    "manufacturer": "奇瑞汽车",
+    "price": "9.99 - 12.99"
+  },
+  {
+    "rank": 11,
+    "model": "长安CS75PLUS",
+    "sales": 175597,
+    "manufacturer": "长安汽车",
+    "price": "10.89 - 14.39"
+  },
+  {
+    "rank": 12,
+    "model": "锋兰达",
+    "sales": 174434,
+    "manufacturer": "广汽丰田",
+    "price": "12.88 - 18.48"
+  },
+  {
+    "rank": 13,
+    "model": "探岳",
+    "sales": 173329,
+    "manufacturer": "一汽-大众",
+    "price": "19.89 - 25.99"
+  },
+  {
+    "rank": 14,
+    "model": "本田CR-V",
+    "sales": 171207,
+    "manufacturer": "东风本田",
+    "price": "18.59 - 24.99"
+  },
+  {
+    "rank": 15,
+    "model": "理想L6",
+    "sales": 166516,
+    "manufacturer": "理想",
+    "price": "24.98 - 27.98"
+  },
+  {
+    "rank": 16,
+    "model": "小米YU7",
+    "sales": 151439,
+    "manufacturer": "小米汽车",
+    "price": "23.35 - 38.99"
+  },
+  {
+    "rank": 17,
+    "model": "问界M8",
+    "sales": 150420,
+    "manufacturer": "AITO 问界",
+    "price": "35.98 - 45.98"
+  },
+  {
+    "rank": 18,
+    "model": "哈弗大狗",
+    "sales": 149708,
+    "manufacturer": "长城汽车",
+    "price": "12.39 - 14.99"
+  },
+  {
+    "rank": 19,
+    "model": "途岳",
+    "sales": 148416,
+    "manufacturer": "上汽大众",
+    "price": "12.59 - 21.66"
+  },
+  {
+    "rank": 20,
+    "model": "宋L DM-i",
+    "sales": 137120,
+    "manufacturer": "比亚迪",
+    "price": "13.58 - 17.58"
+  },
+  {
+    "rank": 21,
+    "model": "海狮06",
+    "sales": 136166,
+    "manufacturer": "比亚迪",
+    "price": "12.99 - 19.98"
+  },
+  {
+    "rank": 22,
+    "model": "元PLUS",
+    "sales": 135446,
+    "manufacturer": "比亚迪",
+    "price": "11.58 - 14.99"
+  },
+  {
+    "rank": 23,
+    "model": "零跑C10",
+    "sales": 135043,
+    "manufacturer": "零跑汽车",
+    "price": "12.28 - 14.28"
+  },
+  {
+    "rank": 24,
+    "model": "缤越",
+    "sales": 133888,
+    "manufacturer": "吉利汽车",
+    "price": "6.68 - 9.78"
+  },
+  {
+    "rank": 25,
+    "model": "奥迪Q5L",
+    "sales": 133589,
+    "manufacturer": "一汽奥迪",
+    "price": "30.98 - 39.98"
+  },
+  {
+    "rank": 26,
+    "model": "奔驰GLC",
+    "sales": 130610,
+    "manufacturer": "北京奔驰",
+    "price": "35.18 - 46.28"
+  },
+  {
+    "rank": 27,
+    "model": "昂科威Plus",
+    "sales": 129095,
+    "manufacturer": "上汽通用别克",
+    "price": "22.99 - 25.99"
+  },
+  {
+    "rank": 28,
+    "model": "银河E5",
+    "sales": 120978,
+    "manufacturer": "吉利汽车",
+    "price": "10.78 - 17.98"
+  },
+  {
+    "rank": 29,
+    "model": "皓影",
+    "sales": 120133,
+    "manufacturer": "广汽本田",
+    "price": "13.79 - 26.39"
+  },
+  {
+    "rank": 30,
+    "model": "银河星舰7",
+    "sales": 119214,
+    "manufacturer": "吉利汽车",
+    "price": "10.18 - 12.98"
+  },
+  {
+    "rank": 31,
+    "model": "问界M9",
+    "sales": 115617,
+    "manufacturer": "AITO 问界",
+    "price": "46.98 - 65.98"
+  },
+  {
+    "rank": 32,
+    "model": "问界M7",
+    "sales": 115540,
+    "manufacturer": "AITO 问界",
+    "price": "24.98 - 38.98"
+  },
+  {
+    "rank": 33,
+    "model": "威兰达",
+    "sales": 112730,
+    "manufacturer": "广汽丰田",
+    "price": "16.98 - 26.48"
+  },
+  {
+    "rank": 34,
+    "model": "捷途X70",
+    "sales": 101378,
+    "manufacturer": "奇瑞汽车",
+    "price": "9.99 - 14.99"
+  },
+  {
+    "rank": 35,
+    "model": "深蓝S05",
+    "sales": 94263,
+    "manufacturer": "深蓝汽车",
+    "price": "11.69 - 14.99"
+  },
+  {
+    "rank": 36,
+    "model": "零跑C11",
+    "sales": 94008,
+    "manufacturer": "零跑汽车",
+    "price": "14.38 - 16.58"
+  },
+  {
+    "rank": 37,
+    "model": "海狮05 EV",
+    "sales": 89932,
+    "manufacturer": "比亚迪",
+    "price": "11.78 - 14.59"
+  },
+  {
+    "rank": 38,
+    "model": "逍客",
+    "sales": 88018,
+    "manufacturer": "东风日产",
+    "price": "12.59 - 17.49"
+  },
+  {
+    "rank": 39,
+    "model": "红旗HS5",
+    "sales": 86496,
+    "manufacturer": "一汽红旗",
+    "price": "18.38 - 24.98"
+  },
+  {
+    "rank": 40,
+    "model": "钛7",
+    "sales": 86257,
+    "manufacturer": "方程豹",
+    "price": "17.98 - 23.98"
+  },
+  {
+    "rank": 41,
+    "model": "长安X5 PLUS",
+    "sales": 85785,
+    "manufacturer": "长安汽车",
+    "price": "6.99 - 11.09"
+  },
+  {
+    "rank": 42,
+    "model": "哈弗H6",
+    "sales": 85688,
+    "manufacturer": "长城汽车",
+    "price": "9.89 - 14.39"
+  },
+  {
+    "rank": 43,
+    "model": "智界R7",
+    "sales": 80888,
+    "manufacturer": "LUXCEED 智界",
+    "price": "24.98 - 33.98"
+  },
+  {
+    "rank": 44,
+    "model": "理想L7",
+    "sales": 80707,
+    "manufacturer": "理想",
+    "price": "30.18 - 35.98"
+  },
+  {
+    "rank": 45,
+    "model": "零跑C16",
+    "sales": 77672,
+    "manufacturer": "零跑汽车",
+    "price": "14.58 - 18.18"
+  },
+  {
+    "rank": 46,
+    "model": "汉兰达",
+    "sales": 77227,
+    "manufacturer": "广汽丰田",
+    "price": "24.98 - 32.58"
+  },
+  {
+    "rank": 47,
+    "model": "AION Y",
+    "sales": 77140,
+    "manufacturer": "广汽埃安",
+    "price": "9.98 - 14.58"
+  },
+  {
+    "rank": 48,
+    "model": "宝马X3",
+    "sales": 76907,
+    "manufacturer": "华晨宝马",
+    "price": "31.80 - 44.99"
+  },
+  {
+    "rank": 49,
+    "model": "零跑B10",
+    "sales": 73061,
+    "manufacturer": "零跑汽车",
+    "price": "9.98 - 14.98"
+  },
+  {
+    "rank": 50,
+    "model": "长安UNI-Z新能源",
+    "sales": 72763,
+    "manufacturer": "长安汽车",
+    "price": "11.79 - 13.59"
+  },
+  {
+    "rank": 51,
+    "model": "宝马X5",
+    "sales": 70951,
+    "manufacturer": "华晨宝马",
+    "price": "59.80 - 83.00"
+  },
+  {
+    "rank": 52,
+    "model": "铂智3X",
+    "sales": 70007,
+    "manufacturer": "广汽丰田",
+    "price": "10.98 - 15.98"
+  },
+  {
+    "rank": 53,
+    "model": "唐新能源",
+    "sales": 68690,
+    "manufacturer": "比亚迪",
+    "price": "17.98 - 19.98"
+  },
+  {
+    "rank": 54,
+    "model": "深蓝S07",
+    "sales": 68597,
+    "manufacturer": "深蓝汽车",
+    "price": "15.69 - 17.69"
+  },
+  {
+    "rank": 55,
+    "model": "哈弗猛龙新能源",
+    "sales": 68513,
+    "manufacturer": "长城汽车",
+    "price": "16.58 - 20.88"
+  },
+  {
+    "rank": 56,
+    "model": "捷途旅行者",
+    "sales": 68233,
+    "manufacturer": "奇瑞汽车",
+    "price": "13.99 - 23.99"
+  },
+  {
+    "rank": 57,
+    "model": "iCAR 超级V23",
+    "sales": 67116,
+    "manufacturer": "奇瑞新能源",
+    "price": "10.98 - 17.48"
+  },
+  {
+    "rank": 58,
+    "model": "长安启源Q07",
+    "sales": 66921,
+    "manufacturer": "长安启源",
+    "price": "12.98 - 17.68"
+  },
+  {
+    "rank": 59,
+    "model": "传祺GS3",
+    "sales": 65474,
+    "manufacturer": "广汽乘用车",
+    "price": "7.98 - 11.18"
+  },
+  {
+    "rank": 60,
+    "model": "钛3",
+    "sales": 65256,
+    "manufacturer": "方程豹",
+    "price": "13.38 - 19.38"
+  },
+  {
+    "rank": 61,
+    "model": "沃尔沃XC60",
+    "sales": 64836,
+    "manufacturer": "沃尔沃亚太",
+    "price": "39.69 - 47.49"
+  },
+  {
+    "rank": 62,
+    "model": "极氪7X",
+    "sales": 64260,
+    "manufacturer": "极氪",
+    "price": "22.98 - 26.99"
+  },
+  {
+    "rank": 63,
+    "model": "乐道L60",
+    "sales": 64230,
+    "manufacturer": "蔚来",
+    "price": "19.28 - 25.59"
+  },
+  {
+    "rank": 64,
+    "model": "长安CS55PLUS",
+    "sales": 61767,
+    "manufacturer": "长安汽车",
+    "price": "9.29 - 11.39"
+  },
+  {
+    "rank": 65,
+    "model": "皇冠陆放",
+    "sales": 59902,
+    "manufacturer": "一汽丰田",
+    "price": "28.48 - 33.28"
+  },
+  {
+    "rank": 66,
+    "model": "瑞虎5x",
+    "sales": 54808,
+    "manufacturer": "奇瑞汽车",
+    "price": "5.99 - 9.99"
+  },
+  {
+    "rank": 67,
+    "model": "豹5",
+    "sales": 54552,
+    "manufacturer": "方程豹",
+    "price": "23.98 - 32.98"
+  },
+  {
+    "rank": 68,
+    "model": "北京越野BJ30",
+    "sales": 54528,
+    "manufacturer": "北��越野",
+    "price": "9.99 - 13.99"
+  },
+  {
+    "rank": 69,
+    "model": "捷达VS5",
+    "sales": 54501,
+    "manufacturer": "一汽-大众捷达",
+    "price": "8.79 - 12.19"
+  },
+  {
+    "rank": 70,
+    "model": "T-ROC探歌",
+    "sales": 54105,
+    "manufacturer": "一汽-大众",
+    "price": "13.89 - 15.87"
+  },
+  {
+    "rank": 71,
+    "model": "阿维塔07",
+    "sales": 53215,
+    "manufacturer": "阿维塔科技",
+    "price": "21.99 - 28.99"
+  },
+  {
+    "rank": 72,
+    "model": "风云T9",
+    "sales": 52201,
+    "manufacturer": "奇瑞汽车",
+    "price": "11.99 - 19.39"
+  },
+  {
+    "rank": 73,
+    "model": "智己LS6",
+    "sales": 51779,
+    "manufacturer": "智己汽车",
+    "price": "21.29 - 30.29"
+  },
+  {
+    "rank": 74,
+    "model": "宝马X1",
+    "sales": 51656,
+    "manufacturer": "华晨宝马",
+    "price": "25.80 - 34.99"
+  },
+  {
+    "rank": 75,
+    "model": "捷途自由者",
+    "sales": 51476,
+    "manufacturer": "奇瑞汽车",
+    "price": "12.49 - 15.49"
+  },
+  {
+    "rank": 76,
+    "model": "领克900",
+    "sales": 51372,
+    "manufacturer": "领克",
+    "price": "29.98 - 41.69"
+  },
+  {
+    "rank": 77,
+    "model": "瑞虎7",
+    "sales": 50771,
+    "manufacturer": "奇瑞汽车",
+    "price": "7.49 - 9.79"
+  },
+  {
+    "rank": 78,
+    "model": "坦克300",
+    "sales": 48879,
+    "manufacturer": "长城汽车",
+    "price": "19.98 - 24.48"
+  },
+  {
+    "rank": 79,
+    "model": "坦克500新能源",
+    "sales": 47659,
+    "manufacturer": "长城汽车",
+    "price": "33.50 - 38.50"
+  },
+  {
+    "rank": 80,
+    "model": "蔚来ES8",
+    "sales": 46729,
+    "manufacturer": "蔚来",
+    "price": "40.68 - 59.80"
+  },
+  {
+    "rank": 81,
+    "model": "东风风神L7",
+    "sales": 46485,
+    "manufacturer": "东风乘用车",
+    "price": "9.49 - 22.45"
+  },
+  {
+    "rank": 82,
+    "model": "领克08 EM-P",
+    "sales": 46084,
+    "manufacturer": "领克",
+    "price": "17.58 - 22.88"
+  },
+  {
+    "rank": 83,
+    "model": "极狐 阿尔法T5",
+    "sales": 45897,
+    "manufacturer": "北汽新能源",
+    "price": "11.38 - 16.78"
+  },
+  {
+    "rank": 84,
+    "model": "理想L9",
+    "sales": 45214,
+    "manufacturer": "理想",
+    "price": "45.98 - 50.98"
+  },
+  {
+    "rank": 85,
+    "model": "瑞虎9",
+    "sales": 44195,
+    "manufacturer": "奇瑞汽车",
+    "price": "14.79 - 20.99"
+  },
+  {
+    "rank": 86,
+    "model": "乐道L90",
+    "sales": 43369,
+    "manufacturer": "蔚来",
+    "price": "26.58 - 31.68"
+  },
+  {
+    "rank": 87,
+    "model": "理想L8",
+    "sales": 43254,
+    "manufacturer": "理想",
+    "price": "32.18 - 42.98"
+  },
+  {
+    "rank": 88,
+    "model": "蔚来ES6",
+    "sales": 43242,
+    "manufacturer": "蔚来",
+    "price": "33.80 - 35.00"
+  },
+  {
+    "rank": 89,
+    "model": "小鹏G6",
+    "sales": 41936,
+    "manufacturer": "小鹏汽车",
+    "price": "17.68 - 19.88"
+  },
+  {
+    "rank": 90,
+    "model": "凯迪拉克XT5",
+    "sales": 41266,
+    "manufacturer": "上汽通用凯迪拉克",
+    "price": "37.99 - 45.99"
+  },
+  {
+    "rank": 91,
+    "model": "领克Z20",
+    "sales": 39919,
+    "manufacturer": "领克",
+    "price": "10.99 - 15.09"
+  },
+  {
+    "rank": 92,
+    "model": "坦克400新能源",
+    "sales": 39901,
+    "manufacturer": "长城汽车",
+    "price": "28.58 - 31.98"
+  },
+  {
+    "rank": 93,
+    "model": "领克06",
+    "sales": 39672,
+    "manufacturer": "领克",
+    "price": "10.86 - 12.98"
+  },
+  {
+    "rank": 94,
+    "model": "奇骏",
+    "sales": 39476,
+    "manufacturer": "东风日产",
+    "price": "16.08 - 26.29"
+  },
+  {
+    "rank": 95,
+    "model": "AION V",
+    "sales": 39466,
+    "manufacturer": "广汽埃安",
+    "price": "10.98 - 19.36"
+  },
+  {
+    "rank": 96,
+    "model": "银河M9",
+    "sales": 39075,
+    "manufacturer": "吉利汽车",
+    "price": "18.38 - 26.98"
+  },
+  {
+    "rank": 97,
+    "model": "唐L",
+    "sales": 38760,
+    "manufacturer": "比亚迪",
+    "price": "22.98 - 28.98"
+  },
+  {
+    "rank": 98,
+    "model": "途昂",
+    "sales": 37808,
+    "manufacturer": "上汽大众",
+    "price": "24.90 - 38.90"
+  },
+  {
+    "rank": 99,
+    "model": "岚图FREE",
+    "sales": 37778,
+    "manufacturer": "岚图汽车",
+    "price": "21.99 - 27.99"
+  },
+  {
+    "rank": 100,
+    "model": "魏牌 蓝山",
+    "sales": 37538,
+    "manufacturer": "长城汽车",
+    "price": "29.98 - 32.68"
+  },
+  {
+    "rank": 101,
+    "model": "银河L7",
+    "sales": 36334,
+    "manufacturer": "吉利汽车",
+    "price": "11.58 - 16.97"
+  },
+  {
+    "rank": 102,
+    "model": "问界M5",
+    "sales": 35875,
+    "manufacturer": "AITO 问界",
+    "price": "22.98 - 27.98"
+  },
+  {
+    "rank": 103,
+    "model": "红旗HS3 PHEV",
+    "sales": 34731,
+    "manufacturer": "一汽红旗",
+    "price": "15.98 - 16.18"
+  },
+  {
+    "rank": 104,
+    "model": "北京越野BJ40增程",
+    "sales": 34659,
+    "manufacturer": "北京越野",
+    "price": "17.98 - 27.98"
+  },
+  {
+    "rank": 105,
+    "model": "奥迪Q3",
+    "sales": 34079,
+    "manufacturer": "一汽奥迪",
+    "price": "25.18 - 29.68"
+  },
+  {
+    "rank": 106,
+    "model": "奔驰GLB",
+    "sales": 33560,
+    "manufacturer": "北京奔驰",
+    "price": "27.39 - 31.19"
+  },
+  {
+    "rank": 107,
+    "model": "哈弗枭龙MAX",
+    "sales": 33009,
+    "manufacturer": "长城汽车",
+    "price": "13.18 - 17.98"
+  },
+  {
+    "rank": 108,
+    "model": "北京越野BJ40",
+    "sales": 32283,
+    "manufacturer": "北京越野",
+    "price": "14.58 - 22.98"
+  },
+  {
+    "rank": 109,
+    "model": "锐界",
+    "sales": 32276,
+    "manufacturer": "长安福特",
+    "price": "22.68 - 30.98"
+  },
+  {
+    "rank": 110,
+    "model": "海狮05 DM-i",
+    "sales": 30845,
+    "manufacturer": "比亚迪",
+    "price": "9.79 - 14.28"
+  },
+  {
+    "rank": 111,
+    "model": "马自达CX-5",
+    "sales": 30759,
+    "manufacturer": "长安马自达",
+    "price": "12.58 - 19.78"
+  },
+  {
+    "rank": 112,
+    "model": "理想i6",
+    "sales": 28971,
+    "manufacturer": "理想",
+    "price": "24.98 - 26.98"
+  },
+  {
+    "rank": 113,
+    "model": "悦意03",
+    "sales": 28613,
+    "manufacturer": "一汽奔腾",
+    "price": "7.98 - 14.99"
+  },
+  {
+    "rank": 114,
+    "model": "坦克300新能源",
+    "sales": 28579,
+    "manufacturer": "长城汽车",
+    "price": "24.98 - 24.98"
+  },
+  {
+    "rank": 115,
+    "model": "eπ008",
+    "sales": 28568,
+    "manufacturer": "奕派科技",
+    "price": "16.99 - 29.86"
+  },
+  {
+    "rank": 116,
+    "model": "腾势N9",
+    "sales": 27849,
+    "manufacturer": "腾势汽车",
+    "price": "38.98 - 46.98"
+  },
+  {
+    "rank": 117,
+    "model": "捷途大圣",
+    "sales": 27034,
+    "manufacturer": "奇瑞汽车",
+    "price": "6.99 - 13.68"
+  },
+  {
+    "rank": 118,
+    "model": "揽巡",
+    "sales": 26667,
+    "manufacturer": "一汽-大众",
+    "price": "24.29 - 29.99"
+  },
+  {
+    "rank": 119,
+    "model": "宝骏悦也Plus",
+    "sales": 26541,
+    "manufacturer": "上汽通用五菱",
+    "price": "7.68 - 11.68"
+  },
+  {
+    "rank": 120,
+    "model": "睿蓝汽车X3 PRO",
+    "sales": 26503,
+    "manufacturer": "睿蓝汽车",
+    "price": "4.99 - 8.99"
+  },
+  {
+    "rank": 121,
+    "model": "捷途旅行者C-DM",
+    "sales": 26209,
+    "manufacturer": "奇瑞汽车",
+    "price": "15.99 - 23.99"
+  },
+  {
+    "rank": 122,
+    "model": "瑞虎3x",
+    "sales": 25952,
+    "manufacturer": "奇瑞汽车",
+    "price": "4.99 - 8.49"
+  },
+  {
+    "rank": 123,
+    "model": "尚界H5",
+    "sales": 25814,
+    "manufacturer": "SAIC 尚界",
+    "price": "15.98 - 19.98"
+  },
+  {
+    "rank": 124,
+    "model": "哈弗猛龙",
+    "sales": 25190,
+    "manufacturer": "长城汽车",
+    "price": "15.69 - 16.69"
+  },
+  {
+    "rank": 125,
+    "model": "传祺GS8",
+    "sales": 25088,
+    "manufacturer": "广汽乘用车",
+    "price": "15.98 - 24.68"
+  },
+  {
+    "rank": 126,
+    "model": "海狮07 EV",
+    "sales": 23991,
+    "manufacturer": "比亚迪",
+    "price": "18.98 - 23.98"
+  },
+  {
+    "rank": 127,
+    "model": "小鹏G7",
+    "sales": 23831,
+    "manufacturer": "小鹏汽车",
+    "price": "19.58 - 22.58"
+  },
+  {
+    "rank": 128,
+    "model": "五菱缤果PLUS",
+    "sales": 23334,
+    "manufacturer": "上汽通用五菱",
+    "price": "7.58 - 9.88"
+  },
+  {
+    "rank": 129,
+    "model": "理想i8",
+    "sales": 23141,
+    "manufacturer": "理想",
+    "price": "32.18 - 36.98"
+  },
+  {
+    "rank": 130,
+    "model": "五菱星光S",
+    "sales": 22703,
+    "manufacturer": "上汽通用五菱",
+    "price": "9.98 - 12.98"
+  },
+  {
+    "rank": 131,
+    "model": "岚图知音",
+    "sales": 22352,
+    "manufacturer": "岚图汽车",
+    "price": "19.69 - 24.29"
+  },
+  {
+    "rank": 132,
+    "model": "红旗HS3",
+    "sales": 22173,
+    "manufacturer": "一汽红旗",
+    "price": "14.58 - 19.58"
+  },
+  {
+    "rank": 133,
+    "model": "极氪9X",
+    "sales": 22051,
+    "manufacturer": "极氪",
+    "price": "46.59 - 59.99"
+  },
+  {
+    "rank": 134,
+    "model": "捷途山海T1",
+    "sales": 22045,
+    "manufacturer": "奇瑞汽车",
+    "price": "13.49 - 17.99"
+  },
+  {
+    "rank": 135,
+    "model": "普拉多",
+    "sales": 21985,
+    "manufacturer": "一汽丰田",
+    "price": "44.98 - 55.98"
+  },
+  {
+    "rank": 136,
+    "model": "奕跑",
+    "sales": 21186,
+    "manufacturer": "悦达起亚",
+    "price": "6.98 - 8.38"
+  },
+  {
+    "rank": 137,
+    "model": "豹8",
+    "sales": 21155,
+    "manufacturer": "方程豹",
+    "price": "37.98 - 42.78"
+  },
+  {
+    "rank": 138,
+    "model": "途胜",
+    "sales": 21120,
+    "manufacturer": "北京现代",
+    "price": "15.98 - 20.78"
+  },
+  {
+    "rank": 139,
+    "model": "smart精灵#1",
+    "sales": 20836,
+    "manufacturer": "smart",
+    "price": "15.49 - 24.99"
+  },
+  {
+    "rank": 140,
+    "model": "ID.4 CROZZ",
+    "sales": 20513,
+    "manufacturer": "一汽-大众",
+    "price": "14.99 - 24.36"
+  },
+  {
+    "rank": 141,
+    "model": "吉利ICON",
+    "sales": 20200,
+    "manufacturer": "吉利汽车",
+    "price": "8.98 - 11.69"
+  },
+  {
+    "rank": 142,
+    "model": "小鹏G9",
+    "sales": 20129,
+    "manufacturer": "小鹏汽车",
+    "price": "24.88 - 27.88"
+  },
+  {
+    "rank": 143,
+    "model": "蓝电E5",
+    "sales": 19962,
+    "manufacturer": "赛力斯蓝电",
+    "price": "9.98 - 15.39"
+  },
+  {
+    "rank": 144,
+    "model": "赛图斯",
+    "sales": 19388,
+    "manufacturer": "悦达起亚",
+    "price": "10.99 - 15.99"
+  },
+  {
+    "rank": 145,
+    "model": "长安启源Q05经典",
+    "sales": 18791,
+    "manufacturer": "长安启源",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 146,
+    "model": "荣威RX5",
+    "sales": 18738,
+    "manufacturer": "上汽集团",
+    "price": "9.99 - 15.59"
+  },
+  {
+    "rank": 147,
+    "model": "豪越L",
+    "sales": 18681,
+    "manufacturer": "吉利汽车",
+    "price": "9.99 - 15.39"
+  },
+  {
+    "rank": 148,
+    "model": "航海家",
+    "sales": 17453,
+    "manufacturer": "长安林肯",
+    "price": "30.58 - 46.88"
+  },
+  {
+    "rank": 149,
+    "model": "传祺向往S7",
+    "sales": 17271,
+    "manufacturer": "广汽乘用车",
+    "price": "15.98 - 22.98"
+  },
+  {
+    "rank": 150,
+    "model": "212 T01",
+    "sales": 17006,
+    "manufacturer": "二一二越野车",
+    "price": "13.99 - 21.99"
+  },
+  {
+    "rank": 151,
+    "model": "捷途山海L7 PLUS",
+    "sales": 16558,
+    "manufacturer": "奇瑞汽车",
+    "price": "11.99 - 16.59"
+  },
+  {
+    "rank": 152,
+    "model": "捷达VS7",
+    "sales": 16497,
+    "manufacturer": "一汽-大众捷达",
+    "price": "10.79 - 14.39"
+  },
+  {
+    "rank": 153,
+    "model": "捷途山海L7",
+    "sales": 15584,
+    "manufacturer": "奇瑞汽车",
+    "price": "11.49 - 22.78"
+  },
+  {
+    "rank": 154,
+    "model": "狮铂拓界",
+    "sales": 15561,
+    "manufacturer": "悦达起亚",
+    "price": "15.49 - 23.78"
+  },
+  {
+    "rank": 155,
+    "model": "传祺GS4",
+    "sales": 14781,
+    "manufacturer": "广汽乘用车",
+    "price": "11.58 - 12.68"
+  },
+  {
+    "rank": 156,
+    "model": "极石01",
+    "sales": 14749,
+    "manufacturer": "ROX极石",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 157,
+    "model": "宋L EV",
+    "sales": 14508,
+    "manufacturer": "比亚迪",
+    "price": "18.98 - 24.98"
+  },
+  {
+    "rank": 158,
+    "model": "马自达EZ-60",
+    "sales": 14382,
+    "manufacturer": "长安马自达",
+    "price": "11.99 - 16.69"
+  },
+  {
+    "rank": 159,
+    "model": "宝骏云海",
+    "sales": 14306,
+    "manufacturer": "上汽通用五菱",
+    "price": "10.98 - 16.58"
+  },
+  {
+    "rank": 160,
+    "model": "风云T8",
+    "sales": 14279,
+    "manufacturer": "奇瑞汽车",
+    "price": "10.39 - 15.09"
+  },
+  {
+    "rank": 161,
+    "model": "深蓝S09",
+    "sales": 14213,
+    "manufacturer": "深蓝汽车",
+    "price": "23.99 - 30.99"
+  },
+  {
+    "rank": 162,
+    "model": "宝马iX1",
+    "sales": 14088,
+    "manufacturer": "华晨宝马",
+    "price": "22.80 - 26.80"
+  },
+  {
+    "rank": 163,
+    "model": "ID.4 X",
+    "sales": 14071,
+    "manufacturer": "上汽大众",
+    "price": "15.99 - 28.34"
+  },
+  {
+    "rank": 164,
+    "model": "别克E5",
+    "sales": 13716,
+    "manufacturer": "上汽通用别克",
+    "price": "16.99 - 21.19"
+  },
+  {
+    "rank": 165,
+    "model": "探险者",
+    "sales": 13569,
+    "manufacturer": "长安福特",
+    "price": "30.98 - 39.98"
+  },
+  {
+    "rank": 166,
+    "model": "捷途X90",
+    "sales": 13522,
+    "manufacturer": "奇瑞汽车",
+    "price": "13.99 - 17.29"
+  },
+  {
+    "rank": 167,
+    "model": "哈弗H9",
+    "sales": 13139,
+    "manufacturer": "长城汽车",
+    "price": "19.99 - 25.79"
+  },
+  {
+    "rank": 168,
+    "model": "沃尔沃XC70插电式混动",
+    "sales": 13099,
+    "manufacturer": "沃尔沃亚太",
+    "price": "41.19 - 49.69"
+  },
+  {
+    "rank": 169,
+    "model": "腾势N8L",
+    "sales": 13024,
+    "manufacturer": "腾势汽车",
+    "price": "29.98 - 34.98"
+  },
+  {
+    "rank": 170,
+    "model": "领睿",
+    "sales": 12709,
+    "manufacturer": "江铃福特",
+    "price": "9.88 - 16.55"
+  },
+  {
+    "rank": 171,
+    "model": "丰田bZ5",
+    "sales": 12674,
+    "manufacturer": "一汽丰田",
+    "price": "12.98 - 19.98"
+  },
+  {
+    "rank": 172,
+    "model": "揽境",
+    "sales": 12201,
+    "manufacturer": "一汽-大众",
+    "price": "26.19 - 36.19"
+  },
+  {
+    "rank": 173,
+    "model": "长安X7 PLUS",
+    "sales": 12142,
+    "manufacturer": "长安汽车",
+    "price": "9.39 - 12.89"
+  },
+  {
+    "rank": 174,
+    "model": "iCAR 03",
+    "sales": 12056,
+    "manufacturer": "奇瑞新能源",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 175,
+    "model": "东风风神L8",
+    "sales": 11754,
+    "manufacturer": "东风乘用车",
+    "price": "12.99 - 25.99"
+  },
+  {
+    "rank": 176,
+    "model": "启辰VX6",
+    "sales": 11586,
+    "manufacturer": "东风日产",
+    "price": "13.49 - 19.99"
+  },
+  {
+    "rank": 177,
+    "model": "星途凌云",
+    "sales": 10425,
+    "manufacturer": "星途",
+    "price": "12.99 - 17.98"
+  },
+  {
+    "rank": 178,
+    "model": "深蓝G318",
+    "sales": 10325,
+    "manufacturer": "深蓝汽车",
+    "price": "18.59 - 22.99"
+  },
+  {
+    "rank": 179,
+    "model": "凯迪拉克XT4",
+    "sales": 10290,
+    "manufacturer": "上汽通用凯迪拉克",
+    "price": "22.97 - 27.57"
+  },
+  {
+    "rank": 180,
+    "model": "纳米06",
+    "sales": 9928,
+    "manufacturer": "东风汽车",
+    "price": "8.99 - 14.98"
+  },
+  {
+    "rank": 181,
+    "model": "哈弗H5",
+    "sales": 9872,
+    "manufacturer": "长城汽车",
+    "price": "12.28 - 19.28"
+  },
+  {
+    "rank": 182,
+    "model": "长安CS35PLUS",
+    "sales": 9790,
+    "manufacturer": "长安汽车",
+    "price": "7.99 - 9.99"
+  },
+  {
+    "rank": 183,
+    "model": "星纪元 ET",
+    "sales": 9767,
+    "manufacturer": "星途",
+    "price": "17.28 - 31.98"
+  },
+  {
+    "rank": 184,
+    "model": "AION i60",
+    "sales": 9746,
+    "manufacturer": "广汽埃安",
+    "price": "10.28 - 13.58"
+  },
+  {
+    "rank": 185,
+    "model": "领克01",
+    "sales": 9512,
+    "manufacturer": "领克",
+    "price": "14.98 - 19.68"
+  },
+  {
+    "rank": 186,
+    "model": "领克09",
+    "sales": 9206,
+    "manufacturer": "领克",
+    "price": "23.88 - 26.58"
+  },
+  {
+    "rank": 187,
+    "model": "五菱星驰",
+    "sales": 9073,
+    "manufacturer": "上汽通用五菱",
+    "price": "5.68 - 8.68"
+  },
+  {
+    "rank": 188,
+    "model": "风云T11",
+    "sales": 9050,
+    "manufacturer": "奇瑞汽车",
+    "price": "18.99 - 25.99"
+  },
+  {
+    "rank": 189,
+    "model": "长安欧尚X5 PLUS",
+    "sales": 9049,
+    "manufacturer": "长安汽车",
+    "price": "9.19 - 11.49"
+  },
+  {
+    "rank": 190,
+    "model": "皓瀚",
+    "sales": 8916,
+    "manufacturer": "东风乘用车",
+    "price": "8.99 - 13.69"
+  },
+  {
+    "rank": 191,
+    "model": "昊铂HT",
+    "sales": 8904,
+    "manufacturer": "昊铂",
+    "price": "18.99 - 32.99"
+  },
+  {
+    "rank": 192,
+    "model": "福特烈马",
+    "sales": 8891,
+    "manufacturer": "江铃福特",
+    "price": "29.98 - 49.88"
+  },
+  {
+    "rank": 193,
+    "model": "宝马iX3",
+    "sales": 8882,
+    "manufacturer": "华晨宝马",
+    "price": "40.50 - 44.50"
+  },
+  {
+    "rank": 194,
+    "model": "极氪X",
+    "sales": 8692,
+    "manufacturer": "极氪",
+    "price": "14.90 - 19.90"
+  },
+  {
+    "rank": 195,
+    "model": "本田HR-V",
+    "sales": 8441,
+    "manufacturer": "东风本田",
+    "price": "10.99 - 12.59"
+  },
+  {
+    "rank": 196,
+    "model": "揽胜极光",
+    "sales": 8229,
+    "manufacturer": "奇瑞捷豹路虎",
+    "price": "42.98 - 47.58"
+  },
+  {
+    "rank": 197,
+    "model": "奥迪Q6",
+    "sales": 8000,
+    "manufacturer": "上汽奥迪",
+    "price": "46.76 - 61.06"
+  },
+  {
+    "rank": 198,
+    "model": "红旗HS7 PHEV",
+    "sales": 7998,
+    "manufacturer": "一汽红旗",
+    "price": "29.08 - 34.58"
+  },
+  {
+    "rank": 199,
+    "model": "瑞虎9 C-DM",
+    "sales": 7969,
+    "manufacturer": "奇瑞汽车",
+    "price": "16.59 - 18.59"
+  },
+  {
+    "rank": 200,
+    "model": "奥迪Q4 e-tron",
+    "sales": 7705,
+    "manufacturer": "一汽奥迪",
+    "price": "28.99 - 36.71"
+  },
+  {
+    "rank": 201,
+    "model": "凯翼昆仑新能源",
+    "sales": 7585,
+    "manufacturer": "凯翼汽车",
+    "price": "10.99 - 21.98"
+  },
+  {
+    "rank": 202,
+    "model": "途铠",
+    "sales": 7311,
+    "manufacturer": "上汽大众",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 203,
+    "model": "探陆",
+    "sales": 7103,
+    "manufacturer": "东风日产",
+    "price": "23.98 - 30.18"
+  },
+  {
+    "rank": 204,
+    "model": "捷达VS8",
+    "sales": 6624,
+    "manufacturer": "一汽-大众捷达",
+    "price": "11.99 - 13.79"
+  },
+  {
+    "rank": 205,
+    "model": "锐际",
+    "sales": 6404,
+    "manufacturer": "长安福特",
+    "price": "16.98 - 22.18"
+  },
+  {
+    "rank": 206,
+    "model": "猛士M817",
+    "sales": 6403,
+    "manufacturer": "猛士科技",
+    "price": "30.19 - 36.99"
+  },
+  {
+    "rank": 207,
+    "model": "海狮07 DM-i",
+    "sales": 6287,
+    "manufacturer": "比亚迪",
+    "price": "16.98 - 20.58"
+  },
+  {
+    "rank": 208,
+    "model": "风云X3",
+    "sales": 6143,
+    "manufacturer": "奇瑞汽车",
+    "price": "8.99 - 12.99"
+  },
+  {
+    "rank": 209,
+    "model": "沃尔沃XC60插电式混动",
+    "sales": 6118,
+    "manufacturer": "沃尔沃亚太",
+    "price": "52.39 - 60.39"
+  },
+  {
+    "rank": 210,
+    "model": "北京现代ix35",
+    "sales": 6109,
+    "manufacturer": "北京现代",
+    "price": "12.18 - 16.78"
+  },
+  {
+    "rank": 211,
+    "model": "北京X7",
+    "sales": 6030,
+    "manufacturer": "北京汽车",
+    "price": "11.99 - 13.99"
+  },
+  {
+    "rank": 212,
+    "model": "冠道",
+    "sales": 5956,
+    "manufacturer": "广汽本田",
+    "price": "23.98 - 32.98"
+  },
+  {
+    "rank": 213,
+    "model": "智己LS9",
+    "sales": 5886,
+    "manufacturer": "智己汽车",
+    "price": "33.28 - 36.28"
+  },
+  {
+    "rank": 214,
+    "model": "长安UNI-K",
+    "sales": 5779,
+    "manufacturer": "长安汽车",
+    "price": "15.49 - 18.49"
+  },
+  {
+    "rank": 215,
+    "model": "缤智",
+    "sales": 5748,
+    "manufacturer": "广汽本田",
+    "price": "11.98 - 13.99"
+  },
+  {
+    "rank": 216,
+    "model": "奥迪Q2L",
+    "sales": 5694,
+    "manufacturer": "一汽奥迪",
+    "price": "17.18 - 21.00"
+  },
+  {
+    "rank": 217,
+    "model": "smart精灵#5",
+    "sales": 5512,
+    "manufacturer": "smart",
+    "price": "18.99 - 37.99"
+  },
+  {
+    "rank": 218,
+    "model": "炫界",
+    "sales": 5488,
+    "manufacturer": "凯翼���车",
+    "price": "6.39 - 7.99"
+  },
+  {
+    "rank": 219,
+    "model": "长安启源Q05",
+    "sales": 5412,
+    "manufacturer": "长安启源",
+    "price": "7.99 - 11.49"
+  },
+  {
+    "rank": 220,
+    "model": "哈弗大狗 PLUS 新能源",
+    "sales": 5393,
+    "manufacturer": "长城汽车",
+    "price": "16.28 - 18.38"
+  },
+  {
+    "rank": 221,
+    "model": "MG ES5",
+    "sales": 5288,
+    "manufacturer": "上汽集团",
+    "price": "11.69 - 19.69"
+  },
+  {
+    "rank": 222,
+    "model": "宝骏悦也",
+    "sales": 5249,
+    "manufacturer": "上汽通用五菱",
+    "price": "8.08 - 9.08"
+  },
+  {
+    "rank": 223,
+    "model": "凯翼昆仑",
+    "sales": 4915,
+    "manufacturer": "凯翼汽车",
+    "price": "9.89 - 16.99"
+  },
+  {
+    "rank": 224,
+    "model": "皓极",
+    "sales": 4895,
+    "manufacturer": "东风乘用车",
+    "price": "12.69 - 14.69"
+  },
+  {
+    "rank": 225,
+    "model": "坦克700新能源",
+    "sales": 4877,
+    "manufacturer": "长城汽车",
+    "price": "42.80 - 70.00"
+  },
+  {
+    "rank": 226,
+    "model": "瑶光C-DM",
+    "sales": 4740,
+    "manufacturer": "星途",
+    "price": "13.79 - 28.68"
+  },
+  {
+    "rank": 227,
+    "model": "岚图泰山",
+    "sales": 4674,
+    "manufacturer": "岚图汽车",
+    "price": "37.99 - 50.99"
+  },
+  {
+    "rank": 228,
+    "model": "纵横G700",
+    "sales": 4625,
+    "manufacturer": "奇瑞汽车",
+    "price": "32.99 - 42.49"
+  },
+  {
+    "rank": 229,
+    "model": "启辰大V",
+    "sales": 4605,
+    "manufacturer": "东风日产",
+    "price": "9.98 - 12.88"
+  },
+  {
+    "rank": 230,
+    "model": "红旗天工08",
+    "sales": 4601,
+    "manufacturer": "一汽红旗",
+    "price": "21.59 - 33.98"
+  },
+  {
+    "rank": 231,
+    "model": "奔驰EQE SUV",
+    "sales": 4432,
+    "manufacturer": "北京奔驰",
+    "price": "48.60 - 63.06"
+  },
+  {
+    "rank": 232,
+    "model": "星途揽月",
+    "sales": 4417,
+    "manufacturer": "星途",
+    "price": "18.79 - 23.99"
+  },
+  {
+    "rank": 233,
+    "model": "马自达CX-50行也",
+    "sales": 4377,
+    "manufacturer": "长安马自达",
+    "price": "13.98 - 23.98"
+  },
+  {
+    "rank": 234,
+    "model": "冒险家",
+    "sales": 4363,
+    "manufacturer": "长安林肯",
+    "price": "23.58 - 34.58"
+  },
+  {
+    "rank": 235,
+    "model": "悦意07",
+    "sales": 4309,
+    "manufacturer": "一汽奔腾",
+    "price": "9.98 - 13.99"
+  },
+  {
+    "rank": 236,
+    "model": "威飒",
+    "sales": 4231,
+    "manufacturer": "广汽丰田",
+    "price": "21.68 - 30.38"
+  },
+  {
+    "rank": 237,
+    "model": "坦克400",
+    "sales": 4215,
+    "manufacturer": "长城汽车",
+    "price": "24.98 - 27.98"
+  },
+  {
+    "rank": 238,
+    "model": "阿维塔11",
+    "sales": 4187,
+    "manufacturer": "阿维塔科技",
+    "price": "27.99 - 42.99"
+  },
+  {
+    "rank": 239,
+    "model": "发现运动",
+    "sales": 4039,
+    "manufacturer": "奇瑞捷豹路虎",
+    "price": "38.83 - 41.98"
+  },
+  {
+    "rank": 240,
+    "model": "领克09 EM-P",
+    "sales": 4027,
+    "manufacturer": "领克",
+    "price": "27.58 - 34.78"
+  },
+  {
+    "rank": 241,
+    "model": "凌放HARRIER",
+    "sales": 3985,
+    "manufacturer": "一汽丰田",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 242,
+    "model": "奔驰EQB",
+    "sales": 3906,
+    "manufacturer": "北京奔驰",
+    "price": "35.20 - 42.80"
+  },
+  {
+    "rank": 243,
+    "model": "本田XR-V",
+    "sales": 3863,
+    "manufacturer": "东风本田",
+    "price": "11.99 - 15.29"
+  },
+  {
+    "rank": 244,
+    "model": "昊铂HL",
+    "sales": 3853,
+    "manufacturer": "昊铂",
+    "price": "26.98 - 31.98"
+  },
+  {
+    "rank": 245,
+    "model": "广汽本田P7",
+    "sales": 3852,
+    "manufacturer": "广汽本田",
+    "price": "19.99 - 24.99"
+  },
+  {
+    "rank": 246,
+    "model": "捷途山海L9",
+    "sales": 3842,
+    "manufacturer": "奇瑞汽车",
+    "price": "16.49 - 24.29"
+  },
+  {
+    "rank": 247,
+    "model": "本田UR-V",
+    "sales": 3819,
+    "manufacturer": "东风本田",
+    "price": "24.68 - 32.98"
+  },
+  {
+    "rank": 248,
+    "model": "劲客",
+    "sales": 3794,
+    "manufacturer": "东风日产",
+    "price": "8.98 - 13.78"
+  },
+  {
+    "rank": 249,
+    "model": "马自达CX-30",
+    "sales": 3648,
+    "manufacturer": "长安马自达",
+    "price": "9.99 - 19.99"
+  },
+  {
+    "rank": 250,
+    "model": "奔驰GLA",
+    "sales": 3401,
+    "manufacturer": "北京奔驰",
+    "price": "29.99 - 34.69"
+  },
+  {
+    "rank": 251,
+    "model": "长安欧尚Z6",
+    "sales": 3373,
+    "manufacturer": "长安汽车",
+    "price": "9.99 - 13.79"
+  },
+  {
+    "rank": 252,
+    "model": "奥迪Q5 e-tron",
+    "sales": 3338,
+    "manufacturer": "上汽奥迪",
+    "price": "29.85 - 43.25"
+  },
+  {
+    "rank": 253,
+    "model": "长安欧尚X7 PLUS",
+    "sales": 3270,
+    "manufacturer": "长安汽车",
+    "price": "7.99 - 13.39"
+  },
+  {
+    "rank": 254,
+    "model": "荣威D5X DMH",
+    "sales": 3257,
+    "manufacturer": "上汽集团",
+    "price": "11.98 - 14.68"
+  },
+  {
+    "rank": 255,
+    "model": "海马8S",
+    "sales": 3217,
+    "manufacturer": "海马汽车",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 256,
+    "model": "奥迪Q6L e-tron",
+    "sales": 3201,
+    "manufacturer": "一汽奥迪",
+    "price": "27.98 - 39.98"
+  },
+  {
+    "rank": 257,
+    "model": "起亚EV5",
+    "sales": 3192,
+    "manufacturer": "悦达起亚",
+    "price": "14.98 - 25.58"
+  },
+  {
+    "rank": 258,
+    "model": "长安UNI-T",
+    "sales": 3165,
+    "manufacturer": "长安汽车",
+    "price": "11.59 - 13.99"
+  },
+  {
+    "rank": 259,
+    "model": "柯米克GT",
+    "sales": 3128,
+    "manufacturer": "上汽大众斯柯达",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 260,
+    "model": "星途ET5",
+    "sales": 3109,
+    "manufacturer": "星途",
+    "price": "14.49 - 15.99"
+  },
+  {
+    "rank": 261,
+    "model": "凯迪拉克XT6",
+    "sales": 3101,
+    "manufacturer": "上汽通用凯迪拉克",
+    "price": "41.27 - 55.27"
+  },
+  {
+    "rank": 262,
+    "model": "极狐 阿尔法T",
+    "sales": 3008,
+    "manufacturer": "北汽新能源",
+    "price": "18.58 - 28.08"
+  },
+  {
+    "rank": 263,
+    "model": "启辰大V DD-i",
+    "sales": 2975,
+    "manufacturer": "东风日产",
+    "price": "11.89 - 17.99"
+  },
+  {
+    "rank": 264,
+    "model": "瑞虎7 PLUS新能源",
+    "sales": 2932,
+    "manufacturer": "奇瑞汽车",
+    "price": "12.99 - 16.69"
+  },
+  {
+    "rank": 265,
+    "model": "风云T10",
+    "sales": 2776,
+    "manufacturer": "奇瑞汽车",
+    "price": "18.99 - 22.99"
+  },
+  {
+    "rank": 266,
+    "model": "五菱星辰",
+    "sales": 2695,
+    "manufacturer": "上汽通用五菱",
+    "price": "6.88 - 10.98"
+  },
+  {
+    "rank": 267,
+    "model": "星途揽月C-DM",
+    "sales": 2665,
+    "manufacturer": "星途",
+    "price": "20.99 - 23.39"
+  },
+  {
+    "rank": 268,
+    "model": "皓影新能源",
+    "sales": 2540,
+    "manufacturer": "广汽本田",
+    "price": "22.59 - 26.99"
+  },
+  {
+    "rank": 269,
+    "model": "星海T5",
+    "sales": 2495,
+    "manufacturer": "东风风行",
+    "price": "15.39 - 16.19"
+  },
+  {
+    "rank": 270,
+    "model": "荣威RX5新能源",
+    "sales": 2438,
+    "manufacturer": "上汽集团",
+    "price": "14.79 - 16.98"
+  },
+  {
+    "rank": 271,
+    "model": "胜达",
+    "sales": 2435,
+    "manufacturer": "北京现代",
+    "price": "19.58 - 26.88"
+  },
+  {
+    "rank": 272,
+    "model": "风行雷霆",
+    "sales": 2413,
+    "manufacturer": "东风风行",
+    "price": "9.98 - 22.99"
+  },
+  {
+    "rank": 273,
+    "model": "柯珞克",
+    "sales": 2401,
+    "manufacturer": "上汽大众斯柯达",
+    "price": "14.99 - 15.49"
+  },
+  {
+    "rank": 274,
+    "model": "星途瑶光",
+    "sales": 2343,
+    "manufacturer": "星途",
+    "price": "13.79 - 23.38"
+  },
+  {
+    "rank": 275,
+    "model": "传祺向往S9",
+    "sales": 2236,
+    "manufacturer": "广汽乘用车",
+    "price": "22.99 - 25.99"
+  },
+  {
+    "rank": 276,
+    "model": "红旗天工06",
+    "sales": 2229,
+    "manufacturer": "一汽红旗",
+    "price": "17.98 - 26.28"
+  },
+  {
+    "rank": 277,
+    "model": "天逸 C5 AIRCROSS",
+    "sales": 2223,
+    "manufacturer": "东风雪铁龙",
+    "price": "14.97 - 18.27"
+  },
+  {
+    "rank": 278,
+    "model": "凯迪拉克GT4",
+    "sales": 2184,
+    "manufacturer": "上汽通用凯迪拉克",
+    "price": "21.97 - 30.97"
+  },
+  {
+    "rank": 279,
+    "model": "东风本田S7",
+    "sales": 2178,
+    "manufacturer": "东风本田",
+    "price": "25.99 - 30.99"
+  },
+  {
+    "rank": 280,
+    "model": "创维EV6",
+    "sales": 2176,
+    "manufacturer": "创维汽车",
+    "price": "9.88 - 25.98"
+  },
+  {
+    "rank": 281,
+    "model": "腾势N7",
+    "sales": 2169,
+    "manufacturer": "腾势汽车",
+    "price": "23.98 - 32.98"
+  },
+  {
+    "rank": 282,
+    "model": "SWM斯威G01",
+    "sales": 2125,
+    "manufacturer": "SWM斯威汽车",
+    "price": "7.99 - 26.98"
+  },
+  {
+    "rank": 283,
+    "model": "奔腾T90",
+    "sales": 2054,
+    "manufacturer": "一汽奔腾",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 284,
+    "model": "北京越野BJ60",
+    "sales": 1947,
+    "manufacturer": "北京越野",
+    "price": "23.88 - 28.58"
+  },
+  {
+    "rank": 285,
+    "model": "坦克500",
+    "sales": 1891,
+    "manufacturer": "长城汽车",
+    "price": "33.50 - 39.50"
+  },
+  {
+    "rank": 286,
+    "model": "标致5008",
+    "sales": 1853,
+    "manufacturer": "东风标致",
+    "price": "13.17 - 18.97"
+  },
+  {
+    "rank": 287,
+    "model": "飞行家",
+    "sales": 1851,
+    "manufacturer": "长安林肯",
+    "price": "50.08 - 76.38"
+  },
+  {
+    "rank": 288,
+    "model": "沃尔沃XC40",
+    "sales": 1848,
+    "manufacturer": "沃尔沃亚太",
+    "price": "26.98 - 35.48"
+  },
+  {
+    "rank": 289,
+    "model": "智跑",
+    "sales": 1771,
+    "manufacturer": "悦达起亚",
+    "price": "13.98 - 15.78"
+  },
+  {
+    "rank": 290,
+    "model": "示界06",
+    "sales": 1769,
+    "manufacturer": "东风汽车",
+    "price": "12.58 - 12.58"
+  },
+  {
+    "rank": 291,
+    "model": "奔驰EQA",
+    "sales": 1721,
+    "manufacturer": "北京奔驰",
+    "price": "32.20 - 32.20"
+  },
+  {
+    "rank": 292,
+    "model": "星途追风",
+    "sales": 1657,
+    "manufacturer": "星途",
+    "price": "10.99 - 16.99"
+  },
+  {
+    "rank": 293,
+    "model": "本田e:NS1",
+    "sales": 1644,
+    "manufacturer": "东风本田",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 294,
+    "model": "领克06 EM-P",
+    "sales": 1641,
+    "manufacturer": "领克",
+    "price": "14.78 - 15.68"
+  },
+  {
+    "rank": 295,
+    "model": "创维HT-i",
+    "sales": 1587,
+    "manufacturer": "创维汽车",
+    "price": "11.68 - 31.68"
+  },
+  {
+    "rank": 296,
+    "model": "仰望U8 L",
+    "sales": 1575,
+    "manufacturer": "仰望",
+    "price": "128.00 - 130.00"
+  },
+  {
+    "rank": 297,
+    "model": "勇士",
+    "sales": 1528,
+    "manufacturer": "北京汽车制造厂",
+    "price": "10.68 - 15.98"
+  },
+  {
+    "rank": 298,
+    "model": "红旗HS7",
+    "sales": 1452,
+    "manufacturer": "一汽红旗",
+    "price": "25.58 - 28.58"
+  },
+  {
+    "rank": 299,
+    "model": "睿蓝7",
+    "sales": 1429,
+    "manufacturer": "睿蓝汽车",
+    "price": "11.57 - 17.97"
+  },
+  {
+    "rank": 300,
+    "model": "智己LS7",
+    "sales": 1413,
+    "manufacturer": "智己汽车",
+    "price": "28.98 - 45.98"
+  },
+  {
+    "rank": 301,
+    "model": "欧尚Z6新能源",
+    "sales": 1369,
+    "manufacturer": "长安汽车",
+    "price": "15.58 - 17.58"
+  },
+  {
+    "rank": 302,
+    "model": "领裕",
+    "sales": 1368,
+    "manufacturer": "江铃福特",
+    "price": "16.98 - 22.18"
+  },
+  {
+    "rank": 303,
+    "model": "帕拉丁",
+    "sales": 1326,
+    "manufacturer": "郑州日产",
+    "price": "16.98 - 29.88"
+  },
+  {
+    "rank": 304,
+    "model": "铂智4X",
+    "sales": 1325,
+    "manufacturer": "广汽丰田",
+    "price": "17.98 - 23.88"
+  },
+  {
+    "rank": 305,
+    "model": "红旗HS6 PHEV",
+    "sales": 1300,
+    "manufacturer": "一汽红旗",
+    "price": "17.88 - 22.88"
+  },
+  {
+    "rank": 306,
+    "model": "SWM斯威X3",
+    "sales": 1270,
+    "manufacturer": "SWM斯威汽车",
+    "price": "5.88 - 5.88"
+  },
+  {
+    "rank": 307,
+    "model": "星光560新能源",
+    "sales": 1205,
+    "manufacturer": "上汽通用五菱",
+    "price": "9.18 - 9.88"
+  },
+  {
+    "rank": 308,
+    "model": "IQ锐歌",
+    "sales": 1201,
+    "manufacturer": "上汽通用凯迪拉克",
+    "price": "29.77 - 41.97"
+  },
+  {
+    "rank": 309,
+    "model": "魏牌 摩卡新能源",
+    "sales": 1171,
+    "manufacturer": "长城汽车",
+    "price": "18.58 - 23.88"
+  },
+  {
+    "rank": 310,
+    "model": "柯迪亚克",
+    "sales": 1166,
+    "manufacturer": "上汽大众斯柯达",
+    "price": "19.19 - 24.39"
+  },
+  {
+    "rank": 311,
+    "model": "北京越野BJ60增程",
+    "sales": 1160,
+    "manufacturer": "北京越野",
+    "price": "25.98 - 30.48"
+  },
+  {
+    "rank": 312,
+    "model": "沃尔沃EX30",
+    "sales": 1151,
+    "manufacturer": "沃尔沃亚太",
+    "price": "20.08 - 26.38"
+  },
+  {
+    "rank": 313,
+    "model": "传祺ES9",
+    "sales": 1146,
+    "manufacturer": "广汽乘用车",
+    "price": "22.98 - 26.98"
+  },
+  {
+    "rank": 314,
+    "model": "英菲尼迪QX60",
+    "sales": 1133,
+    "manufacturer": "东风英菲尼迪",
+    "price": "37.88 - 61.98"
+  },
+  {
+    "rank": 315,
+    "model": "标致4008",
+    "sales": 1122,
+    "manufacturer": "东风标致",
+    "price": "15.97 - 16.97"
+  },
+  {
+    "rank": 316,
+    "model": "昂科旗",
+    "sales": 1087,
+    "manufacturer": "上汽通用别克",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 317,
+    "model": "电动MINI ACEMAN",
+    "sales": 1076,
+    "manufacturer": "光束汽车",
+    "price": "22.99 - 27.99"
+  },
+  {
+    "rank": 318,
+    "model": "SWM斯威G05",
+    "sales": 1055,
+    "manufacturer": "SWM斯威汽车",
+    "price": "8.69 - 12.98"
+  },
+  {
+    "rank": 319,
+    "model": "仰望U8",
+    "sales": 1054,
+    "manufacturer": "仰望",
+    "price": "100.80 - 109.80"
+  },
+  {
+    "rank": 320,
+    "model": "索奈",
+    "sales": 961,
+    "manufacturer": "悦达起亚",
+    "price": "9.19 - 10.09"
+  },
+  {
+    "rank": 321,
+    "model": "探界者",
+    "sales": 891,
+    "manufacturer": "上汽通用雪佛兰",
+    "price": "16.99 - 23.99"
+  },
+  {
+    "rank": 322,
+    "model": "ID.6 CROZZ",
+    "sales": 881,
+    "manufacturer": "一汽-大众",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 323,
+    "model": "奔腾T77",
+    "sales": 874,
+    "manufacturer": "一汽奔腾",
+    "price": "10.58 - 14.18"
+  },
+  {
+    "rank": 324,
+    "model": "e:NP1 极湃1",
+    "sales": 827,
+    "manufacturer": "广汽本田",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 325,
+    "model": "护卫舰07",
+    "sales": 802,
+    "manufacturer": "比亚迪",
+    "price": "17.98 - 25.98"
+  },
+  {
+    "rank": 326,
+    "model": "江淮QX PHEV",
+    "sales": 732,
+    "manufacturer": "江汽集团",
+    "price": "8.99 - 18.69"
+  },
+  {
+    "rank": 327,
+    "model": "探界者Plus",
+    "sales": 702,
+    "manufacturer": "上汽通用雪佛兰",
+    "price": "14.99 - 17.99"
+  },
+  {
+    "rank": 328,
+    "model": "捷途山海L6",
+    "sales": 692,
+    "manufacturer": "奇瑞汽车",
+    "price": "12.39 - 14.49"
+  },
+  {
+    "rank": 329,
+    "model": "蔚来ES7",
+    "sales": 678,
+    "manufacturer": "蔚来",
+    "price": "43.80 - 51.80"
+  },
+  {
+    "rank": 330,
+    "model": "哈弗M6",
+    "sales": 626,
+    "manufacturer": "长城汽车",
+    "price": "7.19 - 9.29"
+  },
+  {
+    "rank": 331,
+    "model": "途观L插电混动",
+    "sales": 568,
+    "manufacturer": "上汽大众",
+    "price": "19.19 - 20.79"
+  },
+  {
+    "rank": 332,
+    "model": "EO 羿欧",
+    "sales": 558,
+    "manufacturer": "北京现代",
+    "price": "11.98 - 18.48"
+  },
+  {
+    "rank": 333,
+    "model": "哪吒X",
+    "sales": 544,
+    "manufacturer": "合众汽车",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 334,
+    "model": "吉利几何E萤火虫",
+    "sales": 532,
+    "manufacturer": "吉利几何",
+    "price": "5.98 - 8.98"
+  },
+  {
+    "rank": 335,
+    "model": "炫界Pro EV",
+    "sales": 516,
+    "manufacturer": "凯翼汽车",
+    "price": "11.99 - 17.66"
+  },
+  {
+    "rank": 336,
+    "model": "星途追风C-DM",
+    "sales": 482,
+    "manufacturer": "星途",
+    "price": "12.98 - 19.58"
+  },
+  {
+    "rank": 337,
+    "model": "长安CS95",
+    "sales": 472,
+    "manufacturer": "长安汽车",
+    "price": "17.59 - 21.39"
+  },
+  {
+    "rank": 338,
+    "model": "IQ傲歌",
+    "sales": 468,
+    "manufacturer": "上汽通用凯迪拉克",
+    "price": "23.97 - 26.97"
+  },
+  {
+    "rank": 339,
+    "model": "启辰星",
+    "sales": 428,
+    "manufacturer": "东风日产",
+    "price": "12.66 - 14.96"
+  },
+  {
+    "rank": 340,
+    "model": "英菲尼迪QX50",
+    "sales": 417,
+    "manufacturer": "东风英菲尼迪",
+    "price": "35.08 - 39.18"
+  },
+  {
+    "rank": 341,
+    "model": "影酷",
+    "sales": 402,
+    "manufacturer": "广汽乘用车",
+    "price": "11.98 - 16.98"
+  },
+  {
+    "rank": 342,
+    "model": "风行T5",
+    "sales": 394,
+    "manufacturer": "东风风行",
+    "price": "6.99 - 13.99"
+  },
+  {
+    "rank": 343,
+    "model": "风行T5 EVO",
+    "sales": 378,
+    "manufacturer": "东风风行",
+    "price": "9.99 - 13.99"
+  },
+  {
+    "rank": 344,
+    "model": "江淮X8 PLUS",
+    "sales": 364,
+    "manufacturer": "江汽集团",
+    "price": "8.98 - 17.98"
+  },
+  {
+    "rank": 345,
+    "model": "捷豹E-PACE",
+    "sales": 354,
+    "manufacturer": "奇瑞捷豹路虎",
+    "price": "26.38 - 32.10"
+  },
+  {
+    "rank": 346,
+    "model": "长安UNI-K 智电iDD",
+    "sales": 319,
+    "manufacturer": "长安汽车",
+    "price": "18.79 - 21.59"
+  },
+  {
+    "rank": 347,
+    "model": "红旗E-HS9",
+    "sales": 318,
+    "manufacturer": "一汽红旗",
+    "price": "50.98 - 77.98"
+  },
+  {
+    "rank": 348,
+    "model": "哪吒L",
+    "sales": 298,
+    "manufacturer": "合众汽车",
+    "price": "12.99 - 18.29"
+  },
+  {
+    "rank": 349,
+    "model": "本田CR-V新能源",
+    "sales": 276,
+    "manufacturer": "东风本田",
+    "price": "22.59 - 26.99"
+  },
+  {
+    "rank": 350,
+    "model": "ZR-V 致在",
+    "sales": 272,
+    "manufacturer": "广汽本田",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 351,
+    "model": "江淮X8 E家",
+    "sales": 246,
+    "manufacturer": "江汽集团",
+    "price": "9.98 - 19.98"
+  },
+  {
+    "rank": 352,
+    "model": "领地",
+    "sales": 230,
+    "manufacturer": "上汽大通",
+    "price": "19.98 - 27.98"
+  },
+  {
+    "rank": 353,
+    "model": "SWM斯威大虎",
+    "sales": 201,
+    "manufacturer": "SWM斯威汽车",
+    "price": "5.69 - 7.89"
+  },
+  {
+    "rank": 354,
+    "model": "RAV4荣放双擎E+",
+    "sales": 176,
+    "manufacturer": "一汽丰田",
+    "price": "24.88 - 29.78"
+  },
+  {
+    "rank": 355,
+    "model": "星迈罗",
+    "sales": 174,
+    "manufacturer": "上汽通用雪佛兰",
+    "price": "13.99 - 16.49"
+  },
+  {
+    "rank": 356,
+    "model": "捷途X70 C-DM",
+    "sales": 166,
+    "manufacturer": "奇瑞汽车",
+    "price": "14.99 - 18.99"
+  },
+  {
+    "rank": 357,
+    "model": "VGV U70",
+    "sales": 166,
+    "manufacturer": "中国重汽VGV",
+    "price": "7.79 - 11.89"
+  },
+  {
+    "rank": 358,
+    "model": "极越01",
+    "sales": 160,
+    "manufacturer": "极越汽车",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 359,
+    "model": "风光580",
+    "sales": 159,
+    "manufacturer": "东风小康",
+    "price": "7.99 - 14.49"
+  },
+  {
+    "rank": 360,
+    "model": "奕泽IZOA",
+    "sales": 156,
+    "manufacturer": "一汽丰田",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 361,
+    "model": "纳米BOX",
+    "sales": 154,
+    "manufacturer": "东风汽车",
+    "price": "5.47 - 7.47"
+  },
+  {
+    "rank": 362,
+    "model": "风光S560",
+    "sales": 154,
+    "manufacturer": "东风小康",
+    "price": "6.79 - 9.99"
+  },
+  {
+    "rank": 363,
+    "model": "Aion LX",
+    "sales": 145,
+    "manufacturer": "广汽埃安",
+    "price": "28.66 - 46.96"
+  },
+  {
+    "rank": 364,
+    "model": "MG ONE",
+    "sales": 130,
+    "manufacturer": "上汽集团",
+    "price": "10.78 - 13.88"
+  },
+  {
+    "rank": 365,
+    "model": "捷途X90 C-DM",
+    "sales": 123,
+    "manufacturer": "奇瑞汽车",
+    "price": "15.99 - 24.39"
+  },
+  {
+    "rank": 366,
+    "model": "森雅R7",
+    "sales": 114,
+    "manufacturer": "一汽吉林",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 367,
+    "model": "开拓者",
+    "sales": 89,
+    "manufacturer": "上汽通用雪佛兰",
+    "price": "19.49 - 33.39"
+  },
+  {
+    "rank": 368,
+    "model": "红旗国耀",
+    "sales": 84,
+    "manufacturer": "一汽红旗",
+    "price": "136.58 - 166.00"
+  },
+  {
+    "rank": 369,
+    "model": "合创Z03",
+    "sales": 79,
+    "manufacturer": "合创汽车",
+    "price": "13.48 - 18.28"
+  },
+  {
+    "rank": 370,
+    "model": "丰田C-HR",
+    "sales": 64,
+    "manufacturer": "广汽丰田",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 371,
+    "model": "探影",
+    "sales": 64,
+    "manufacturer": "一汽-大众",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 372,
+    "model": "魔方",
+    "sales": 58,
+    "manufacturer": "北京汽车",
+    "price": "9.99 - 15.39"
+  },
+  {
+    "rank": 373,
+    "model": "猛士917",
+    "sales": 57,
+    "manufacturer": "猛士科技",
+    "price": "63.77 - 109.80"
+  },
+  {
+    "rank": 374,
+    "model": "北京越野BJ80",
+    "sales": 53,
+    "manufacturer": "北京越野",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 375,
+    "model": "哪吒AYA",
+    "sales": 49,
+    "manufacturer": "合众汽车",
+    "price": "6.58 - 9.49"
+  },
+  {
+    "rank": 376,
+    "model": "Ariya艾睿雅",
+    "sales": 48,
+    "manufacturer": "东风日产",
+    "price": "19.99 - 28.29"
+  },
+  {
+    "rank": 377,
+    "model": "威兰达新能源",
+    "sales": 37,
+    "manufacturer": "广汽丰田",
+    "price": "26.68 - 30.18"
+  },
+  {
+    "rank": 378,
+    "model": "风光500",
+    "sales": 36,
+    "manufacturer": "东风小康",
+    "price": "5.48 - 8.58"
+  },
+  {
+    "rank": 379,
+    "model": "福特电马",
+    "sales": 35,
+    "manufacturer": "长安福特",
+    "price": "23.98 - 36.99"
+  },
+  {
+    "rank": 380,
+    "model": "标致2008",
+    "sales": 31,
+    "manufacturer": "东风标致",
+    "price": "9.97 - 9.97"
+  },
+  {
+    "rank": 381,
+    "model": "长安CS85 COUPE",
+    "sales": 16,
+    "manufacturer": "长安汽车",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 382,
+    "model": "创酷",
+    "sales": 12,
+    "manufacturer": "上汽通用雪佛兰",
+    "price": "10.99 - 12.89"
+  },
+  {
+    "rank": 383,
+    "model": "奥迪Q2L e-tron",
+    "sales": 11,
+    "manufacturer": "一汽奥迪",
+    "price": "24.38 - 24.38"
+  },
+  {
+    "rank": 384,
+    "model": "奥迪e-tron",
+    "sales": 11,
+    "manufacturer": "一汽奥迪",
+    "price": "54.68 - 64.88"
+  },
+  {
+    "rank": 385,
+    "model": "ID.6 X",
+    "sales": 10,
+    "manufacturer": "上汽大众",
+    "price": "25.99 - 33.89"
+  },
+  {
+    "rank": 386,
+    "model": "风光ix5",
+    "sales": 6,
+    "manufacturer": "东风小康",
+    "price": "9.98 - 16.59"
+  },
+  {
+    "rank": 387,
+    "model": "合创007",
+    "sales": 5,
+    "manufacturer": "合创汽车",
+    "price": "25.98 - 27.98"
+  },
+  {
+    "rank": 388,
+    "model": "元pro",
+    "sales": 4,
+    "manufacturer": "比亚迪",
+    "price": "0.00 - 0.00"
+  },
+  {
+    "rank": 389,
+    "model": "荣威RX9",
+    "sales": 4,
+    "manufacturer": "上汽集团",
+    "price": "20.98 - 28.98"
+  },
+  {
+    "rank": 390,
+    "model": "一汽丰田bZ4X",
+    "sales": 4,
+    "manufacturer": "一汽丰田",
+    "price": "19.98 - 28.48"
+  },
+  {
+    "rank": 391,
+    "model": "五菱星云",
+    "sales": 2,
+    "manufacturer": "上汽通用五菱",
+    "price": "8.98 - 10.58"
+  },
+  {
+    "rank": 392,
+    "model": "启辰T60",
+    "sales": 1,
+    "manufacturer": "东风日产",
+    "price": "8.68 - 11.28"
+  },
+  {
+    "rank": 393,
+    "model": "睿蓝9",
+    "sales": 1,
+    "manufacturer": "睿蓝汽车",
+    "price": "10.99 - 19.79"
+  }
+]

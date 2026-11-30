@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "HANDOFF.md"
+  ],
+  "mcp": {
+    "servers": {
+      "edge-devtools": {
+        "type": "local",
+        "command": [
+          "D:\\myapp\\nodejs\\npx.cmd",
+          "-y",
+          "chrome-devtools-mcp@latest",
+          "--executablePath",
+          "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+          "--isolated"
+        ]
+      },
+      "playwright": {
+        "type": "local",
+        "command": [
+          "D:\\myapp\\nodejs\\npx.cmd",
+          "-y",
+          "@playwright/mcp@latest",
+          "--browser",
+          "msedge"
+        ]
+      }
+    }
+  }
+}

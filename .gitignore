@@ -1,26 +1,9 @@
-.DS_Store
-node_modules
-/dist
+# 仅用于忽略仓库根目录的本地调试产物；前端自己的规则在 frontend/.gitignore。
+# 注意用「/」锚定根目录，别写成 **/*.png，那会把 src/assets 里的图片也忽略掉。
 
+# Playwright / 调试截图
+/.playwright-mcp/
+/*.png
 
-# local env files
-.env.local
-.env.*.local
-
-# Log files
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# MCP / AI 工具产生的本地文件
-.playwright-mcp/
-
-# Editor directories and files
-.idea
-.vscode
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# 后端运行日志
+*.log
