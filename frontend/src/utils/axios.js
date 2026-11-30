@@ -4,15 +4,9 @@ import router from '@/router'
 import store from '../store'
 import { getToken } from '@/utils/auth'
 
-// 后端地址只在这里写一次，下面两个实例都会跟着变。
-//
-// 取值优先级：
-//   1. 构建时注入的 VUE_APP_API_BASE_URL（GitHub Actions / 线上构建用）
-//   2. 本地开发回落到 6166
-// 末尾统一补一个斜杠，避免拼成 https://xxx.comdata/catalogs。
-const BASE_URL = `${String(
-    process.env.VUE_APP_API_BASE_URL || 'http://localhost:6166/',
-).replace(/\/+$/, '')}/`
+// 后端地址只在这里写一次。换端口（PORT=7000 node server.js）时改这一行即可，
+// 下面两个实例都会跟着变。
+const BASE_URL = 'http://localhost:6166/'
 
 // 创建axios实例
 const service = axios.create({
