@@ -14,10 +14,6 @@ done:
     没设时回落 http://localhost:6166/，末尾自动补斜杠。两个实例共用。
   - 新增 .github/workflows/deploy-pages.yml（push main 自动 npm ci + build，发 Pages，
     VUE_APP_API_BASE_URL 取 Actions Variable `API_BASE_URL`）+ backend/package.json（npm start，engines>=18）。
-  - render.yaml 保留（Blueprint 一键部署后端），但用户网络打不开 render.com，方案降级为备选。
-  - 已废弃 Zeabur（2026 起 Free 计划只给「管理自有服务器」，无免费实例）、
-    Railway（免费层每月仅 $1，常驻 Node 撑不住）。
-  - 新增根 README.md（本地运行 / Render / 隧道备选 / 限制）、frontend/.env.example、根 .gitignore。
   - 已装 cloudflared（winget，C:\Program Files (x86)\cloudflared\cloudflared.exe）。
     首次 quick tunnel 报 429（免账号临时隧道被限流），加 --protocol http2 重开成功。
   - 新增根 启动隧道.bat：检测/拉起 backend 6166 → 启动 cloudflared quick tunnel，
@@ -25,13 +21,17 @@ done:
   - 端到端验证通过：用隧道地址 build 前端 → 本地静态服务 8081 托管 dist →
     Playwright 登录 admin/123456 → /resource/datasets 拉到 24 个数据集，0 个失败请求。
     产物 chunk-common*.js 里已内联 trycloudflare 域名，证明 env 注入生效。
+  - 新增根 README.md（本地运行 / Render / 隧道备选 / 限制）、frontend/.env.example、根 .gitignore。
+  - 托管平台结论已定：Zeabur（2026 起 Free 只给「管理自有服务器」）、Railway（免费仅 $1/月）、
+    Render（见 pitfalls：官方免卡但实际注册要卡）都不适合当默认方案。
 
 next:
   - 仓库仍是 private：GitHub 免费账号 Pages 只对 public 开放，需用户改 public
     （Settings -> General -> Danger Zone -> Change visibility）。
   - 用户开 Pages（Settings -> Pages -> Source = GitHub Actions）。
   - 用户跑 启动隧道.bat 拿地址 → 填 Actions Variable API_BASE_URL（带尾斜杠）→ 重跑 workflow。
-  - 隧道方案要求本机常开、地址每次重启会变；要稳定地址需把后端放到常开机（Railway/云服务器）。
+  - 待用户在这些里选一条后端落地方案：本机隧道（已验证）/ Railway（地址稳，$1 额度风险）/
+    国内轻量云（长期推荐）。选定后只改 API_BASE_URL，前端不用动。
 
 files:
   axios: frontend/src/utils/axios.js
@@ -53,11 +53,12 @@ env:
   note: 仓库 private；Pages 免费版需 public
 
 pitfalls:
+  - Render 官方文档写「免费实例不需要信用卡」，但实际注册/建服务会要姓名+国籍+银行卡且无跳过入口
+    （社区大量反馈，属反滥用风控）。别再拿文档结论推给用户；国内网络本身也打不开 render.com。
   - GitHub Pages 不能跑 Node，别把 backend 放进 dist 或指望 Pages 提供接口。
   - vue.config.js 的 publicPath 已是 './'，天然适配 Pages 子路径，别改回 '/'。
   - 路由是 hash 模式，Pages 不需要 404.html 重写。
-  - quick tunnel 免账号、有 429 限流风险，重开或换 --protocol http2 可绕过；地址每次重启都变。
-  - Render 免费实例休眠 + 国内打不开；Railway 免费仅 $1/月。
+  - quick tunnel 免账号、有 429 限流风险，重开或换 --protocol http2 可绕过；地址每次重启都变，本机需常开。
   - PowerShell 会把 git 的 stderr 当异常报退出码 1，判断 push 是否成功看 `git ls-remote origin main`。
 
 update-rule:
