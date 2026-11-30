@@ -5,61 +5,57 @@ meta:
   updated: "2026-11-30"
 
 task:
-  now: 把平台发布出去（前端 GitHub Pages + 后端公网地址）
-  status: in-progress
-  verified: partial
+  now: 取消发布计划，改为优化本地启动体验
+  status: done
+  verified: true
 
 done:
-  - 前端后端地址可配置：frontend/src/utils/axios.js 读 process.env.VUE_APP_API_BASE_URL，
-    没设时回落 http://localhost:6166/，末尾自动补斜杠。两个实例共用。
-  - 新增 .github/workflows/deploy-pages.yml（push main 自动 npm ci + build，发 Pages，
-    VUE_APP_API_BASE_URL 取 Actions Variable `API_BASE_URL`）+ backend/package.json（npm start，engines>=18）。
-  - 已装 cloudflared（winget，C:\Program Files (x86)\cloudflared\cloudflared.exe）。
-    首次 quick tunnel 报 429（免账号临时隧道被限流），加 --protocol http2 重开成功。
-  - 新增根 启动隧道.bat：检测/拉起 backend 6166 → 启动 cloudflared quick tunnel，
-    chcp 65001 + UTF-8 中文（旧 启动.bat 是 UTF-8 却 chcp 936，中文会乱码，别照抄）。
-  - 端到端验证通过：用隧道地址 build 前端 → 本地静态服务 8081 托管 dist →
-    Playwright 登录 admin/123456 → /resource/datasets 拉到 24 个数据集，0 个失败请求。
-    产物 chunk-common*.js 里已内联 trycloudflare 域名，证明 env 注入生效。
-  - 新增根 README.md（本地运行 / Render / 隧道备选 / 限制）、frontend/.env.example、根 .gitignore。
-  - 托管平台结论已定：Zeabur（2026 起 Free 只给「管理自有服务器」）、Railway（免费仅 $1/月）、
-    Render（见 pitfalls：官方免卡但实际注册要卡）都不适合当默认方案。
+  - 发布相关的改动已全部回滚：axios.js 恢复写死 http://localhost:6166/；
+    删除 .github/workflows/deploy-pages.yml、render.yaml、backend/package.json、
+    frontend/.env.example、README.md、启动隧道.bat（提交 "chore: revert deployment changes"）。
+  - 「启动慢」定位到两个不同的问题，都不是白屏：
+    1) 前端窗口刷 229 行 [3%] setup / [7%] compile —— 是 vue-cli 默认挂的
+       progress-webpack-plugin，不是后端在加载数据。已在 vue.config.js 用
+       devServer.client.progress=false 关掉，现在只剩 20 行且都是有用的。
+    2) dev server 也会跑 CompressionPlugin 去 gzip 4MB bundle。改成只在
+       NODE_ENV=production 时启用，dev 启动实测 26→11~14 秒。
+  - 启动.bat 重写：后端与前端并行起（以前串行等后端）、用 netstat 判端口后立刻
+    打开浏览器（以前）→ 改为不等待，编译一开始就打开 starting.html 等待页。
+  - 新增根 starting.html：file:// 打开的等待页，用 <img> 探测
+    http://localhost:8080/favicon.ico（dev server 编译中请求会挂起，编完才返回，
+    正好等于「真能访问了」），就绪后 location.replace 跳应用。实测 6.6 秒跳转成功。
+  - 实测：build DONE，dist 仍产出 25 个 .gz；dev 编译成功日志 11.7 秒。
 
 next:
-  - 仓库仍是 private：GitHub 免费账号 Pages 只对 public 开放，需用户改 public
-    （Settings -> General -> Danger Zone -> Change visibility）。
-  - 用户开 Pages（Settings -> Pages -> Source = GitHub Actions）。
-  - 用户跑 启动隧道.bat 拿地址 → 填 Actions Variable API_BASE_URL（带尾斜杠）→ 重跑 workflow。
-  - 待用户在这些里选一条后端落地方案：本机隧道（已验证）/ Railway（地址稳，$1 额度风险）/
-    国内轻量云（长期推荐）。选定后只改 API_BASE_URL，前端不用动。
+  - 用户双击 启动.bat 体验一次，确认等待页与日志是否满意。
+  - 可选未做：npx update-browserslist-db 消掉 Browserslist 三行英文警告（会改 lockfile）。
+  - 可选未做：把 echarts / echarts-gl / element-ui 拆出首屏（chunk-vendors 目前
+    2.9MB / gz 845KB），能再快几秒，但要改全局注册方式，风险中。
 
 files:
-  axios: frontend/src/utils/axios.js
-  workflow: .github/workflows/deploy-pages.yml
-  tunnel-bat: 启动隧道.bat
-  render: render.yaml
-  readme: README.md
+  bat: C:/Users/REDMI/Desktop/Data-Viz/启动.bat
+  waitpage: C:/Users/REDMI/Desktop/Data-Viz/starting.html
+  config: C:/Users/REDMI/Desktop/Data-Viz/frontend/vue.config.js
 
 commands:
   backend: "cd backend && node server.js"
   dev: "cd frontend && npm.cmd run dev"
   build: "cd frontend && npm.cmd run build"
-  tunnel: "启动隧道.bat（或 cloudflared tunnel --url http://localhost:6166 --no-autoupdate --protocol http2）"
 
 env:
   backend-port: 6166
   frontend-port: 8080
-  github-repo: "git@github.com:zhiyingsama/data-viz-lowcode.git"
-  note: 仓库 private；Pages 免费版需 public
+  note: Windows 用 npm.cmd / npx.cmd；全仓 lint 基线本就红，只跑自己改的文件
 
 pitfalls:
-  - Render 官方文档写「免费实例不需要信用卡」，但实际注册/建服务会要姓名+国籍+银行卡且无跳过入口
-    （社区大量反馈，属反滥用风控）。别再拿文档结论推给用户；国内网络本身也打不开 render.com。
-  - GitHub Pages 不能跑 Node，别把 backend 放进 dist 或指望 Pages 提供接口。
-  - vue.config.js 的 publicPath 已是 './'，天然适配 Pages 子路径，别改回 '/'。
-  - 路由是 hash 模式，Pages 不需要 404.html 重写。
-  - quick tunnel 免账号、有 429 限流风险，重开或换 --protocol http2 可绕过；地址每次重启都变，本机需常开。
-  - PowerShell 会把 git 的 stderr 当异常报退出码 1，判断 push 是否成功看 `git ls-remote origin main`。
+  - .bat 必须 GBK + CRLF。cmd 按字节偏移找 goto/call 标签：LF 换行或
+    UTF-8(chcp 65001) 中文都会吞字节，报「'1' 不是内部或外部命令」。
+    改 bat 的流程：write 到临时 UTF-8 → PowerShell 转 GBK + CRLF 覆盖。
+  - 不能用 `cmd /c "启动.bat" > log` 测启动脚本：start 出来的 cmd /k 子进程会继承
+    重定向句柄，父进程会一直等管道关闭 → 命令挂死到超时。
+  - dev 的编译进度刷屏来自 progress-webpack-plugin（vue-cli serve.js 里挂的），
+    不是后端日志；后端启动只有 10 行 banner。
+  - starting.html 用图片探测而不是 fetch：file:// 页面 fetch http:// 会被 CORS 拦。
 
 update-rule:
   when: 每次任务收尾，回复用户前

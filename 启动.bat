@@ -1,22 +1,23 @@
 @echo off
 chcp 936 >nul
 setlocal
-title DATA-VIZ 数据可视化大屏
+title DATA-VIZ 数据可视化平台
 cd /d "%~dp0"
 
 set "ROOT=%~dp0"
 set "BACKEND=%ROOT%backend"
 set "FRONTEND=%ROOT%frontend"
+set "PAGE=http://localhost:8080/"
 
 echo.
 echo   ==========================================
-echo     DATA-VIZ  数据可视化大屏  一键启动
+echo      DATA-VIZ 数据可视化平台   一键启动
 echo   ==========================================
 echo.
 
 where node >nul 2>nul
 if errorlevel 1 (
-    echo   [错误] 没有找到 Node.js，请先安装 Node.js 16 以上版本再运行。
+    echo   [错误] 没找到 Node.js，请先安装 Node.js 18 以上版本。
     echo.
     pause
     exit /b 1
@@ -24,18 +25,18 @@ if errorlevel 1 (
 for /f "delims=" %%v in ('node -v') do echo   Node.js  %%v
 echo.
 
-rem ---------- 后端 6166 ----------
+rem ---------------- 后端：先甩出去，不等待 ----------------
 call :port_up 6166
 if "%PORT_UP%"=="1" (
-    echo   [跳过] 后端已经在 6166 端口运行
+    echo   [跳过] 后端 6166 已经在运行
 ) else (
-    echo   [启动] 后端  node server.js  - 端口 6166
+    echo   [启动] 后端 6166
     start "DATA-VIZ backend" /d "%BACKEND%" cmd /k node server.js
 )
 
-rem ---------- 前端 8080 ----------
+rem ---------------- 前端 ----------------
 if not exist "%FRONTEND%\node_modules" (
-    echo   [准备] 第一次运行，正在安装前端依赖，可能要几分钟...
+    echo   [准备] 首次运行，安装前端依赖（只需一次，可能要几分钟）
     pushd "%FRONTEND%"
     call npm install
     popd
@@ -44,42 +45,29 @@ if not exist "%FRONTEND%\node_modules" (
 
 call :port_up 8080
 if "%PORT_UP%"=="1" (
-    echo   [跳过] 前端已经在 8080 端口运行
+    echo   [跳过] 前端 8080 已经在运行
+    echo.
+    start "" "%PAGE%"
+    echo   [就绪] %PAGE%
 ) else (
-    echo   [启动] 前端  npm run dev  - 端口 8080
+    echo   [启动] 前端 8080
     start "DATA-VIZ frontend" /d "%FRONTEND%" cmd /k npm run dev
+    echo.
+    echo   [提示] 正在编译，浏览器马上会打开，编好后自动进入平台
+    start "" "%ROOT%starting.html"
 )
+
 echo.
-
-echo   [等待] 前端编译中，一般 20 - 40 秒，好了会自动打开浏览器...
-set /a WAITED=0
-:WAIT_FE
-call :port_up 8080
-if "%PORT_UP%"=="1" goto FE_READY
-set /a WAITED+=1
-if %WAITED% geq 60 goto FE_TIMEOUT
-ping -n 3 127.0.0.1 >nul
-goto WAIT_FE
-
-:FE_READY
-echo   [完成] http://localhost:8080
-start "" http://localhost:8080
-goto DONE
-
-:FE_TIMEOUT
-echo   [超时] 两分钟还没起来，去看 frontend 那个窗口里的红色报错。
-
-:DONE
-echo.
-echo   测试账号  admin / zhangsan / lisi     密码  123456
-echo   关闭服务  直接关掉 backend 和 frontend 两个窗口
+echo   ----------------------------------------------------------
+echo    测试账号  admin / zhangsan / lisi     密码都是 123456
+echo    停止服务  关掉 backend 和 frontend 两个黑窗口
+echo   ----------------------------------------------------------
 echo.
 pause
 exit /b 0
 
 rem ---------------------------------------------------------------
-rem  子过程: 检查端口是否已在监听, 结果写入环境变量 PORT_UP
-rem  用法: call :port_up 8080
+rem 端口监听检测
 rem ---------------------------------------------------------------
 :port_up
 set "PORT_UP="
