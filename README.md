@@ -65,6 +65,23 @@ VUE_APP_API_BASE_URL=https://your-backend.example.com/
 
 `API_BASE_URL` 没配时会回落到 `http://localhost:6166/`，别人打开会接口报错——先配变量再部署。
 
+### 备选：国内打不开 Render 时，用本机 + Cloudflare 隧道
+
+render.com 在国内常常连不上。这种情况不用换平台，把后端跑在自己电脑上，用 Cloudflare 免费隧道映射到公网即可：
+
+1. 装一次隧道工具（只需一次）：
+
+   ```powershell
+   winget install Cloudflare.cloudflared
+   ```
+
+2. 双击仓库根目录的 `启动隧道.bat`。它会先拉起 `backend/server.js`（6166），再开隧道。
+3. 窗口里会出现一行地址，形如 `https://xxxx-xxxx-xxxx.trycloudflare.com`，把它**带结尾斜杠**填进 `API_BASE_URL` 变量，然后在 Actions 里重跑一次 `Deploy frontend to GitHub Pages`。
+4. 验证：浏览器打开 `https://xxxx.trycloudflare.com/health`，返回 `{"code":200,...,"status":"up"}` 就通了。
+
+> 局限（务必知道）：这台电脑必须一直开着、隧道窗口不能关，否则外网立刻断开；隧道的 `trycloudflare.com` 地址**每次重启都会变**，变了要重新填变量并重跑工作流；Cloudflare 对免账号的临时隧道不做可用性承诺，偶尔会被限流（报 `429`），等几分钟重开即可。
+> 想要固定地址、又不想让自己电脑 24 小时开机，就把后端放到一台常开的机器上（Railway、云服务器都行），填它的地址即可，前端不用改。
+
 ### 三、AI 分析（可选）
 
 AI 分析需要一个大模型 API Key，默认走 OpenRouter：
