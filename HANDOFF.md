@@ -18,9 +18,11 @@ done:
     VUE_APP_API_BASE_URL 取仓库 Actions Variable `API_BASE_URL`，产物发 Pages。
   - 新增 render.yaml（rootDir=backend，npm start，healthCheck /health）+ backend/package.json
     （仅 start 脚本，engines>=18，后端本身零依赖）。后端 HOST 默认 0.0.0.0、PORT 读环境变量，已适配云。
+  - 对比过后端托管免费层：Railway 免费每月仅 $1 额度，常驻服务跑不满一个月；
+    Render 免费层是真长期免费（$0、无需卡、750 实例小时/月、15 分钟休眠约 1 分钟唤醒），故选 Render。
   - 新增根 README.md（本地运行/两段部署步骤/限制）与 frontend/.env.example。
   - 新增根 .gitignore，只忽略根级调试截图 /*.png、.playwright-mcp/、*.log。
-  - 已提交并推送 main：262589b（后续文档小提交另算）。本地 npm run build 通过。
+  - 已提交并推送 main（262589b / 4fa2ff3）。
 
 next:
   - 仓库目前是 private：GitHub 免费账号的 Pages 只对 public 仓库开放。
@@ -53,7 +55,8 @@ pitfalls:
   - GitHub Pages 不能跑 Node，别把 backend 放进 dist 或指望 Pages 提供接口。
   - vue.config.js 的 publicPath 已是 './'，天然适配 Pages 子路径，别改回 '/'。
   - 路由是 hash 模式，Pages 不需要 404.html 重写。
-  - Render 免费实例会休眠，冷启动 30~60 秒；重启后临时磁盘数据（爬虫结果/自定义爬虫/服务商配置）丢失，仓库内 data/*.json 会恢复。
+  - Railway 免费层每月仅 $1 用量，常驻 Node 服务约 $4.5/月；要长期免费用 Render（750 实例小时/月，会休眠约 1 分钟唤醒）。
+  - Render 免费实例会休眠，冷启动约 1 分钟；重启后临时磁盘数据（爬虫结果/自定义爬虫/服务商配置）丢失，仓库内 data/*.json 会恢复。
   - PowerShell 会把 git 的 stderr 当异常报退出码 1，判断 push 是否成功看 `git ls-remote origin main`。
 
 update-rule:

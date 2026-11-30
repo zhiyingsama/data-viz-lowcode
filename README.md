@@ -42,15 +42,17 @@ VUE_APP_API_BASE_URL=https://your-backend.example.com/
 
 ## 部署：前端 GitHub Pages + 后端 Render
 
-### 一、后端起在 Render（免费）
+### 一、后端起在 Render（长期免费）
 
 1. 登录 [Render](https://render.com)，`New` → `Blueprint`，选择本仓库。
-2. Render 会读根目录的 `render.yaml`，自动创建 `data-viz-backend` 服务（rootDir=`backend`，启动命令 `npm start`）。
+2. Render 会自动读根目录的 `render.yaml`，创建 `data-viz-backend` 服务（Root Directory=`backend`，启动命令 `npm start`）。
 3. 部署完成后拿到公网地址，形如 `https://data-viz-backend.onrender.com`。
 4. 打开这个地址的 `/health`，返回 200 即成功。
+5. （可选）在服务的 `Environment` 里加 `OPENROUTER_API_KEY`，AI 分析才能用。
 
-> 免费实例 15 分钟无请求会休眠，首次访问要等 30~60 秒唤醒。
-> 后端数据（爬虫抓取结果、新增的自定义爬虫、AI 服务商配置）写在临时磁盘上，**重新部署会丢失**；仓库里自带的 `backend/data/*.json` 会随部署恢复。
+> 免费层是长期免费的：$0/月、不需要信用卡，每月 750 实例小时（一个月最多 744 小时，够一个服务整月跑）。代价是 15 分钟无请求会休眠，别人下次访问要等约 1 分钟唤醒。
+> 后端数据（爬虫抓取结果、新增的自定义爬虫、AI 服务商配置）在临时磁盘上，**重新部署会丢失**；仓库里自带的 `backend/data/*.json` 会随部署恢复。
+> 备选 Railway：免费层每月只有 $1 额度，常驻服务跑不满一个月，不建议长期用，所以默认选 Render。
 
 ### 二、前端发到 GitHub Pages
 
