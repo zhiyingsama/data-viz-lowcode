@@ -18,7 +18,7 @@ Data-Viz/                     ← 仓库根,.git 在这里(2026-10-17 由 onetwi
 └── opencode.json             ← OpenCode 项目配置(留在根)
 ```
 
-- **`.gitignore` 已经跟着前端搬进 `frontend/`**,所以里面的 `/dist` 现在正确锚定到 `frontend/dist`,`node_modules` 这类无前缀规则对任意层级都有效。**根目录现在没有任何 `.gitignore`**,是故意的。
+- **`.gitignore` 已经跟着前端搬进 `frontend/`**,所以里面的 `/dist` 现在正确锚定到 `frontend/dist`,`node_modules` 这类无前缀规则对任意层级都有效。根目录另有一个极简 `.gitignore`,只忽略根级调试截图(`/*.png`)、`.playwright-mcp/` 和 `*.log`;**别在里面写 `**/*.png`**,那会把 `frontend/src/assets` 的图片一起忽略掉。
 - 这次搬运用 `git add -A` 后由 git 自动识别为 **346 条 `R`(重命名)**,提交历史完整保留;另有 4 条(如 `.eslintignore`、`leftMenu.vue`)因为我在搬之前已大幅改写、相似度低于阈值,git 记成了「删旧 + 增新」,用 `git log --follow` 仍可追溯。**逐文件核对过数量:292 − 1(我事先删的 footerNav)+ 8 个新文件 = 299 = 磁盘实际数,零丢失。**
 - 前端命令**一律要在 `frontend/` 里跑**(或用 `workdir` 参数)。会话工作目录仍留在仓库根,所以 `git`、`AGENTS.md`、`opencode.json` 直接可用。
 - 根目录的 `%SCALA_HOME%bin` 是个历史遗留的**空目录**,不是前端也不是后端,先原样留着。
